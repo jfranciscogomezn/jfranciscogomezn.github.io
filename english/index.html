@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="theme-color" content="#0b1020">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>English Daily 5</title>
+<title>English Daily</title>
 <style>
 :root{--bg:#0b1020;--card:#141c38;--line:#243056;--text:#e6ebf7;--muted:#9aa6c4;--ok:#4fd1c5;--warn:#ffb86b;--bad:#ff7b8a;--acc:#7c9cff}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -19,7 +19,7 @@ button.sec{background:transparent;color:var(--text);border:1px solid var(--line)
 button.ok{background:var(--ok)}button.bad{background:var(--bad)}
 button:disabled{opacity:.4}
 button.full{width:100%;margin-top:10px}
-input,textarea{width:100%;font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0e1530;color:var(--text);margin-top:8px}
+input,textarea,select{width:100%;font:inherit;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0e1530;color:var(--text);margin-top:8px}
 .expr{font-size:24px;font-weight:800;color:var(--ok)}
 .pill{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
 .bar{height:8px;background:#0e1530;border-radius:99px;overflow:hidden;margin-top:8px}.bar>div{height:100%;background:var(--ok)}
@@ -27,65 +27,28 @@ input,textarea{width:100%;font:inherit;padding:12px;border-radius:10px;border:1p
 .fb.good{background:rgba(79,209,197,.12);border:1px solid var(--ok)}.fb.nope{background:rgba(255,123,138,.12);border:1px solid var(--bad)}
 .timer{font-family:ui-monospace,monospace;font-size:14px;color:var(--warn)}
 .opt{display:block;width:100%;text-align:left;margin-top:8px;background:#0e1530;color:var(--text);border:1px solid var(--line);font-weight:500}
-.hidden{display:none}
 .gate{border-color:var(--warn)}
+.menu{display:block;width:100%;text-align:left;background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:16px;margin:10px 0;font-weight:500}
+.menu b{font-size:18px;display:block;color:var(--ok)}
+.qbig{font-size:22px;font-weight:700;margin:14px 0}
+.chip{display:inline-block;margin:4px 4px 0 0;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:#0e1530;color:var(--text);font-weight:600}
+.chip.on{background:var(--acc);color:#0b1020;border-color:var(--acc)}
 small{font-size:12px}
 </style>
 </head>
 <body>
 <div id="app"><p class="muted">Cargando…</p></div>
-<template id="flow"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 364 770" width="100%" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5">
-<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9aa6c4"/></marker></defs>
-<rect width="364" height="770" fill="#0b1020"/>
-<g stroke="#9aa6c4" stroke-width="1.6" fill="none" marker-end="url(#ar)">
-<path d="M140 62V82"/><path d="M140 166V186"/><path d="M140 228V246"/><path d="M140 318V338"/><path d="M140 376V394"/><path d="M140 470V490"/>
-<path d="M230 282H280"/><path d="M318 264V124H274"/>
-<path d="M232 432H280"/><path d="M318 414V36H274"/>
-<path d="M140 606V622"/><path d="M140 694V712"/><path d="M226 658H280"/>
-</g>
-<g font-size="11" fill="#9aa6c4"><text x="248" y="276">No</text><text x="248" y="426">No</text><text x="148" y="334">Sí</text><text x="148" y="486">Sí</text><text x="148" y="708">Sí</text><text x="246" y="652">No</text></g>
-<rect x="10" y="10" width="260" height="52" rx="10" fill="#141c38" stroke="#7c9cff"/>
-<text x="140" y="31" text-anchor="middle" fill="#e6ebf7" font-weight="700">1. Cada día abre la app</text>
-<text x="140" y="49" text-anchor="middle" fill="#9aa6c4">Telegram te recuerda a las 10 PM</text>
-<rect x="10" y="82" width="260" height="84" rx="10" fill="#141c38" stroke="#7c9cff"/>
-<text x="140" y="102" text-anchor="middle" fill="#e6ebf7" font-weight="700">2. Práctica de 30 minutos</text>
-<text x="140" y="120" text-anchor="middle" fill="#9aa6c4">Aprende cada expresión + 3 ejemplos</text>
-<text x="140" y="137" text-anchor="middle" fill="#9aa6c4">4 ejercicios: elegir · completar</text>
-<text x="140" y="154" text-anchor="middle" fill="#9aa6c4">traducir · dictado  + tu propia frase</text>
-<rect x="10" y="186" width="260" height="42" rx="10" fill="#141c38" stroke="#7c9cff"/>
-<text x="140" y="204" text-anchor="middle" fill="#e6ebf7" font-weight="700">3. Prueba de dominio</text><text x="140" y="220" text-anchor="middle" fill="#9aa6c4">10 preguntas</text>
-<path d="M140 246L230 282L140 318L50 282z" fill="#141c38" stroke="#ffb86b"/>
-<text x="140" y="287" text-anchor="middle" fill="#e6ebf7" font-weight="700">¿9/10 o más?</text>
-<rect x="280" y="264" width="76" height="40" rx="8" fill="#141c38" stroke="#ff7b8a"/>
-<text x="318" y="281" text-anchor="middle" fill="#e6ebf7" font-size="11">Repasa y</text><text x="318" y="296" text-anchor="middle" fill="#e6ebf7" font-size="11">repite</text>
-<rect x="10" y="338" width="260" height="38" rx="10" fill="#141c38" stroke="#4fd1c5"/>
-<text x="140" y="362" text-anchor="middle" fill="#e6ebf7" font-weight="700">+1 aprobación</text>
-<path d="M140 394L232 432L140 470L48 432z" fill="#141c38" stroke="#ffb86b"/>
-<text x="140" y="428" text-anchor="middle" fill="#e6ebf7" font-weight="700" font-size="11.5">¿2 aprobaciones en</text>
-<text x="140" y="443" text-anchor="middle" fill="#e6ebf7" font-weight="700" font-size="11.5">días distintos?</text>
-<rect x="280" y="414" width="76" height="40" rx="8" fill="#141c38" stroke="#ff7b8a"/>
-<text x="318" y="431" text-anchor="middle" fill="#e6ebf7" font-size="11">Vuelve</text><text x="318" y="446" text-anchor="middle" fill="#e6ebf7" font-size="11">mañana</text>
-<rect x="10" y="490" width="260" height="42" rx="10" fill="#4fd1c5"/>
-<text x="140" y="516" text-anchor="middle" fill="#0b1020" font-weight="800">Desbloqueas las siguientes 5</text>
-<line x1="10" y1="550" x2="354" y2="550" stroke="#243056" stroke-dasharray="4 4"/>
-<text x="10" y="572" fill="#ffb86b" font-weight="700">Cada domingo · 4:00 PM</text>
-<rect x="10" y="582" width="260" height="24" rx="8" fill="#141c38" stroke="#ffb86b"/>
-<text x="140" y="599" text-anchor="middle" fill="#e6ebf7" font-weight="700">Examen exigente con Claude</text>
-<path d="M140 622L226 658L140 694L54 658z" fill="#141c38" stroke="#ffb86b"/>
-<text x="140" y="663" text-anchor="middle" fill="#e6ebf7" font-weight="700">¿Aprobaste?</text>
-<rect x="280" y="630" width="76" height="56" rx="8" fill="#141c38" stroke="#ff7b8a"/>
-<text x="318" y="648" text-anchor="middle" fill="#e6ebf7" font-size="11">Te quedas</text><text x="318" y="662" text-anchor="middle" fill="#e6ebf7" font-size="11">en las</text><text x="318" y="676" text-anchor="middle" fill="#e6ebf7" font-size="11">últimas 5</text>
-<rect x="10" y="712" width="260" height="46" rx="10" fill="#141c38" stroke="#4fd1c5"/>
-<text x="140" y="732" text-anchor="middle" fill="#e6ebf7" font-weight="700">Ingresa el código en la app</text>
-<text x="140" y="749" text-anchor="middle" fill="#9aa6c4">y sigues avanzando</text>
-</svg></template>
 <script>
 const REPO='jfranciscogomezn/jfranciscogomezn.github.io', PATH='english/progress.json';
-const SALT='fg-english-2026', SESSION_MIN=30, PASS=9;
-let ITEMS=[], P=null, SHA=null;
+const SALT='fg-english-2026';
+const BLOCK=3, SESSION_MIN=15, NITEMS=100;
+const PASS_RATIO=5/6;            // prueba de dominio: 5 de 6
+const EXAM_PRON_MIN=15, EXAM_PRON_N=15, EXAM_PRON_PASS=0.8;
+let ITEMS=[], QUESTIONS=[], PRON=[], P=null, SHA=null;
 const $=s=>document.querySelector(s);
 const app=()=>$('#app');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const js=t=>JSON.stringify(t).replace(/"/g,'&quot;');
 const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const addDays=(s,n)=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return d.toISOString().slice(0,10)};
 const dow=s=>new Date(s+'T12:00:00').getDay();
@@ -95,16 +58,32 @@ const close=(user,target,tol)=>{const u=norm(user),t=norm(target);if(!u)return f
 const variants=e=>e.split(' / ').map(v=>v.replace(/\(.*?\)/g,'').replace(/…|\.\.\./g,'').trim()).filter(Boolean);
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 async function sha6(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,6).toUpperCase()}
-function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
-function listen(inputSel){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){alert('Tu navegador no soporta dictado. Usa el micrófono del teclado.');return}const r=new R();r.lang='en-US';r.onresult=e=>{$(inputSel).value=e.results[0][0].transcript};r.start()}
-const blockItems=b=>ITEMS.slice((b-1)*5,b*5).map((it,i)=>({...it,n:(b-1)*5+i+1}));
-const TOTAL=20;
+function speak(t,rate){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=rate||.9;speechSynthesis.speak(u)}catch(e){}}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+function listen(cb){if(!SR){cb(null);return}const r=new SR();r.lang='en-US';r.interimResults=false;r.maxAlternatives=3;
+  let done=false;r.onresult=e=>{done=true;cb([...e.results[0]].map(a=>a.transcript))};r.onerror=()=>{if(!done){done=true;cb([])}};r.onend=()=>{if(!done){done=true;cb([])}};r.start()}
+const sp=(t,cls)=>`<button class="sec ${cls||''}" style="padding:6px 10px" onclick="speak(${js(t)})">🔊</button>`;
+
+/* ---------- blocks (3 expressions) ---------- */
+const curItems=()=>{const s=P.blockStart;return ITEMS.slice(s-1,Math.min(s-1+BLOCK,NITEMS)).map((it,i)=>({...it,n:s+i}))};
+const TOTAL_BLOCKS=()=>P.currentBlock+Math.ceil((NITEMS-(P.blockStart+BLOCK-1))/BLOCK);
 
 /* ---------- storage: local + GitHub ---------- */
 const token=()=>{try{return localStorage.getItem('gh_token')||''}catch(e){return ''}};
 function saveLocal(){try{localStorage.setItem('progress',JSON.stringify(P))}catch(e){}}
 function loadLocal(){try{return JSON.parse(localStorage.getItem('progress')||'null')}catch(e){return null}}
 const b64e=s=>btoa(unescape(encodeURIComponent(s))), b64d=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,''))));
+function migrate(p){
+  if(!p||!p.version) p={version:2,startDate:null,blockSize:BLOCK,blockStart:1,currentBlock:1,approvals:{},history:[],practiceDays:[],sundays:{},review:[],updatedAt:''};
+  if(p.version===1){ // bloques de 5 -> bloques de 3, continuando en la primera expresión del bloque actual
+    const start=(p.currentBlock-1)*5+1;
+    p.approvalsV1=p.approvals; p.version=2; p.blockSize=BLOCK; p.blockStart=start;
+    p.currentBlock=Math.ceil((start-1)/BLOCK)+1;   // 6 -> bloque 3 (exprs 6-8)
+    p.approvals={}; p.approvals[p.currentBlock]=[]; p.migratedAt=today();
+  }
+  p.pronExams=p.pronExams||{};
+  return p;
+}
 async function pull(){
   const tk=token(); let remote=null;
   try{
@@ -114,56 +93,28 @@ async function pull(){
   }catch(e){}
   const local=loadLocal();
   if(remote&&local) P=(local.updatedAt||'')>(remote.updatedAt||'')?local:remote; else P=remote||local;
-  if(!P||!P.version) P={version:1,startDate:null,currentBlock:1,approvals:{},history:[],practiceDays:[],sundays:{},review:[],updatedAt:''};
-  saveLocal();
+  const before=P&&P.version; P=migrate(P); saveLocal();
+  if(before===1&&token()) await push();
 }
 let syncMsg='';
 async function push(){
   P.updatedAt=new Date().toISOString(); saveLocal();
-  const tk=token(); if(!tk){syncMsg='Guardado solo en este celular (configura el token para sincronizar).';return}
+  const tk=token(); if(!tk){syncMsg='Guardado solo en este dispositivo (configura el token para sincronizar).';return}
   try{
     const body={message:`progress: bloque ${P.currentBlock}`,content:b64e(JSON.stringify(P,null,2)),...(SHA?{sha:SHA}:{})};
     const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${PATH}`,{method:'PUT',headers:{Authorization:'Bearer '+tk,'Content-Type':'application/json'},body:JSON.stringify(body)});
-    if(r.ok){SHA=(await r.json()).content.sha;syncMsg='Progreso sincronizado ✔'}else{syncMsg='No se pudo sincronizar ('+r.status+'). Quedó guardado en el celular.';if(r.status===409||r.status===422){await pull()}}
-  }catch(e){syncMsg='Sin conexión: guardado en el celular.'}
+    if(r.ok){SHA=(await r.json()).content.sha;syncMsg='Progreso sincronizado ✔'}else{syncMsg='No se pudo sincronizar ('+r.status+'). Quedó guardado en el dispositivo.';if(r.status===409||r.status===422){await pull()}}
+  }catch(e){syncMsg='Sin conexión: guardado en el dispositivo.'}
 }
 
 /* ---------- Sunday gate ---------- */
 function pendingSunday(){
   if(!P.startDate) return null;
-  const t=today(); if(dow(t)===0) return null;              // Sunday itself: no gate yet
-  const last=addDays(t,-dow(t));                             // most recent Sunday
+  const t=today(); if(dow(t)===0) return null;
+  const last=addDays(t,-dow(t));
   if(last<P.startDate) return null;
   if(P.sundays[last]) return null;
   return last;
-}
-
-/* ---------- screens ---------- */
-function home(){
-  const b=P.currentBlock, ap=(P.approvals[b]||[]), gate=pendingSunday(), t=today();
-  const done=b>TOTAL;
-  let h=`<h1>English Daily 5</h1><p class="muted">Avanzas solo cuando dominas tus 5 expresiones.</p>`;
-  if(done){app().innerHTML=h+`<div class="card"><h2>¡Completaste las 100 expresiones! 🎉</h2><p class="muted">Sigue repasando con la sesión del domingo.</p></div>`;return}
-  if(gate){h+=`<div class="card gate"><h2>⛔ Examen del domingo pendiente (${gate})</h2>
-    <p class="muted">Antes de seguir, registra el resultado de tu sesión del domingo con Claude.</p>
-    <input id="code" placeholder="Código de desbloqueo (6 caracteres)" autocapitalize="characters">
-    <button class="full ok" onclick="submitCode('${gate}')">Aprobé: validar código</button>
-    <button class="full bad" onclick="failSunday('${gate}')">No aprobé / No hice la sesión</button>
-    <div id="gfb"></div></div>`;app().innerHTML=h;return}
-  if(dow(t)===0) h+=`<div class="card gate"><b>Hoy es domingo:</b> a las 4:00 PM tienes el examen con Claude. Si ya lo hiciste y aprobaste, ingresa aquí el código.
-    <input id="code" placeholder="Código de desbloqueo"><button class="full sec" onclick="submitCode('${t}')">Validar código</button><div id="gfb"></div></div>`;
-  const items=blockItems(b);
-  h+=`<div class="card"><div class="row"><span class="pill">Bloque ${b} de ${TOTAL}</span><span class="pill">Expresiones ${(b-1)*5+1}–${b*5}</span></div>
-  <h2>Tus 5 expresiones</h2>${items.map(it=>`<div style="margin:6px 0"><b>${it.n}. ${esc(it.e)}</b> <span class="muted">— ${esc(it.t)}</span></div>`).join('')}
-  <h2>Dominio del bloque</h2><p class="muted">Necesitas aprobar la prueba (≥ ${PASS}/10) en <b>2 días distintos</b>.</p>
-  <div class="bar"><div style="width:${Math.min(ap.length,2)*50}%"></div></div>
-  <p class="muted" style="margin-top:6px">Aprobaciones: ${ap.length}/2 ${ap.length?'('+ap.join(', ')+')':''}</p>
-  ${ap.includes(t)?'<p class="muted">✔ Ya aprobaste hoy. Vuelve mañana para la segunda aprobación.</p>':''}
-  <button class="full" onclick="startPractice()">▶ Práctica de ${SESSION_MIN} minutos</button>
-  <button class="full sec" onclick="startTest()" ${ap.includes(t)?'disabled':''}>Prueba de dominio</button></div>`;
-  if(P.review&&P.review.length) h+=`<div class="card"><b>Repaso obligatorio:</b> ${P.review.map(n=>esc(ITEMS[n-1].e)).join(' · ')}</div>`;
-  h+=`<div class="card"><p class="muted">${esc(syncMsg||'')}</p><div class="row"><button class="sec" onclick="howto()">❓ ¿Cómo funciona?</button><button class="sec" onclick="settings()">⚙ Configuración</button></div></div>`;
-  app().innerHTML=h;
 }
 async function submitCode(sun){
   const c=($('#code').value||'').trim().toUpperCase(); const exp=await sha6(`PASS|${P.currentBlock}|${sun}|${SALT}`);
@@ -171,129 +122,244 @@ async function submitCode(sun){
   else $('#gfb').innerHTML='<div class="fb nope">Código inválido. Verifica con Claude el código de esta semana.</div>';
 }
 async function failSunday(sun){
-  if(!confirm('Se registrará como NO aprobado y te quedarás en las últimas 5 expresiones. ¿Continuar?'))return;
+  if(!confirm('Se registrará como NO aprobado y te quedarás en las últimas expresiones. ¿Continuar?'))return;
   const b=P.currentBlock, ap=P.approvals[b]||[];
-  if(ap.length===0&&b>1){P.currentBlock=b-1;} P.approvals[P.currentBlock]=[];
+  if(ap.length===0&&P.blockStart>1){P.currentBlock=b-1;P.blockStart=Math.max(1,P.blockStart-BLOCK)}
+  P.approvals[P.currentBlock]=[];
   P.sundays[sun]={result:'fail',block:P.currentBlock};
   const nums=prompt('Opcional: números de las expresiones que fallaste con Claude (ej: 7, 12, 15)')||'';
-  P.review=[...new Set([...(P.review||[]),...nums.split(/[^0-9]+/).map(Number).filter(n=>n>=1&&n<=100)])];
+  P.review=[...new Set([...(P.review||[]),...nums.split(/[^0-9]+/).map(Number).filter(n=>n>=1&&n<=NITEMS)])];
   await push();home();
 }
 
-/* ---------- practice (30 min, 4 exercises per expression) ---------- */
-let S=null;
-function startPractice(){
-  if(!P.startDate){P.startDate=today()}
-  const items=blockItems(P.currentBlock);
-  const steps=[];
-  items.forEach(it=>{steps.push({k:'study',it});[['choice',0],['blank',1],['translate',2],['dictation',3]].forEach(([k,p])=>steps.push({k,it,p}));steps.push({k:'own',it})});
-  const prev=ITEMS.slice(0,(P.currentBlock-1)*5).map((it,i)=>({...it,n:i+1}));
-  const rev=shuffle([...(P.review||[]).map(n=>({...ITEMS[n-1],n})),...shuffle(prev).slice(0,3)]).slice(0,4);
-  rev.forEach(it=>steps.push({k:'choice',it,p:Math.floor(Math.random()*4),review:true}));
-  S={steps,i:0,end:Date.now()+SESSION_MIN*60000};
-  tick();step();
+/* ---------- home: menú ---------- */
+function home(){
+  stopTimer();
+  const gate=pendingSunday(), t=today(), sun=dow(t)===0;
+  let h=`<h1>English Daily</h1><p class="muted">Elige qué quieres practicar hoy.</p>`;
+  if(gate) h+=`<div class="card gate"><b>⛔ Examen del domingo pendiente (${gate})</b><p class="muted">Vocabulary está bloqueado hasta registrar el resultado. Questions y Pronunciation siguen disponibles.</p><button class="full sec" onclick="vocabHome()">Registrar resultado</button></div>`;
+  if(sun&&!gate) h+=`<div class="card gate"><b>Hoy es domingo · examen semanal (40 min)</b><p class="muted">1) Examen de Pronunciation en la app (~${EXAM_PRON_MIN} min). 2) Sesión de Vocabulary con Claude a las 4:00 PM (~25 min). Dale a Claude el código de resultado de Pronunciation.</p>
+    ${P.pronExams[t]?`<p style="margin-top:6px">Pronunciation hoy: <b>${P.pronExams[t].score}/${P.pronExams[t].total}</b> · código <b>${P.pronExams[t].code}</b></p>`:`<button class="full" onclick="startPronExam()">▶ Examen de Pronunciation</button>`}</div>`;
+  h+=`<button class="menu" onclick="vocabHome()"><b>📘 Vocabulary</b><span class="muted">Bloque ${P.currentBlock} · expresiones ${P.blockStart}–${Math.min(P.blockStart+BLOCK-1,NITEMS)} · ${SESSION_MIN} min</span></button>
+  <button class="menu" onclick="qHome()"><b>💬 Questions</b><span class="muted">30 preguntas de italki · 3 al día · 90 s hablando</span></button>
+  <button class="menu" onclick="pronHome()"><b>🗣 Pronunciation</b><span class="muted">gonna, wanna, hafta, didja… · ejemplos con audio y ejercicio de oído</span></button>`;
+  h+=`<div class="card"><p class="muted">${esc(syncMsg||'')}</p><div class="row"><button class="sec" onclick="howto()">❓ ¿Cómo funciona?</button><button class="sec" onclick="settings()">⚙ Configuración</button></div></div>`;
+  app().innerHTML=h;
 }
-let timerH=null;
-function tick(){clearInterval(timerH);timerH=setInterval(()=>{const el=$('#tm');if(!el||!S)return;const s=Math.max(0,Math.round((S.end-Date.now())/1000));el.textContent=`⏱ ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(s===0){clearInterval(timerH);el.textContent='⏱ ¡Tiempo! Termina el ejercicio y haz la prueba.'}},1000)}
-function hdr(){const st=S.steps[S.i];return `<div class="row" style="justify-content:space-between"><span class="pill">${st.review?'Repaso':'Expresión '+st.it.n} · paso ${S.i+1}/${S.steps.length}</span><span id="tm" class="timer"></span></div><div class="bar"><div style="width:${S.i/S.steps.length*100}%"></div></div>`}
-function next(){S.i++;if(S.i>=S.steps.length){finishPractice();return}step()}
+
+/* ---------- Vocabulary ---------- */
+function vocabHome(){
+  const b=P.currentBlock, ap=(P.approvals[b]||[]), gate=pendingSunday(), t=today();
+  let h=`<div class="row" style="justify-content:space-between"><h1>📘 Vocabulary</h1><button class="sec" onclick="home()">← Menú</button></div>`;
+  if(P.blockStart>NITEMS){app().innerHTML=h+`<div class="card"><h2>¡Completaste las 100 expresiones! 🎉</h2></div>`;return}
+  if(gate){h+=`<div class="card gate"><h2>⛔ Examen del domingo pendiente (${gate})</h2>
+    <p class="muted">Antes de seguir, registra el resultado de tu sesión del domingo con Claude.</p>
+    <input id="code" placeholder="Código de desbloqueo (6 caracteres)" autocapitalize="characters">
+    <button class="full ok" onclick="submitCode('${gate}')">Aprobé: validar código</button>
+    <button class="full bad" onclick="failSunday('${gate}')">No aprobé / No hice la sesión</button>
+    <div id="gfb"></div></div>`;app().innerHTML=h;return}
+  if(dow(t)===0) h+=`<div class="card gate"><b>Domingo:</b> si ya hiciste el examen con Claude y aprobaste, ingresa el código.
+    <input id="code" placeholder="Código de desbloqueo"><button class="full sec" onclick="submitCode('${t}')">Validar código</button><div id="gfb"></div></div>`;
+  const items=curItems(), nq=items.length*2, need=Math.ceil(nq*PASS_RATIO);
+  h+=`<div class="card"><div class="row"><span class="pill">Bloque ${b}</span><span class="pill">Expresiones ${items[0].n}–${items[items.length-1].n} de ${NITEMS}</span></div>
+  <h2>Tus ${items.length} expresiones</h2>${items.map(it=>`<div style="margin:6px 0"><b>${it.n}. ${esc(it.e)}</b> <span class="muted">— ${esc(it.t)}</span></div>`).join('')}
+  <h2>Dominio del bloque</h2><p class="muted">Aprueba la prueba (≥ ${need}/${nq}) en <b>2 días distintos</b>.</p>
+  <div class="bar"><div style="width:${Math.min(ap.length,2)*50}%"></div></div>
+  <p class="muted" style="margin-top:6px">Aprobaciones: ${ap.length}/2 ${ap.length?'('+ap.join(', ')+')':''}</p>
+  ${ap.includes(t)?'<p class="muted">✔ Ya aprobaste hoy. Vuelve mañana para la segunda aprobación.</p>':''}
+  <button class="full" onclick="startPractice()">▶ Práctica de ${SESSION_MIN} minutos</button>
+  <button class="full sec" onclick="startTest()" ${ap.includes(t)?'disabled':''}>Prueba de dominio</button></div>`;
+  if(P.review&&P.review.length) h+=`<div class="card"><b>Repaso obligatorio:</b> ${P.review.map(n=>n+'. '+esc(ITEMS[n-1].e)).join(' · ')}</div>`;
+  app().innerHTML=h;
+}
+
+/* practice: estudiar significado + ejemplos, repetir en voz alta cada ejemplo, 1 chequeo rápido */
+let S=null,timerH=null;
+function stopTimer(){clearInterval(timerH);timerH=null}
+function startPractice(){
+  if(!P.startDate)P.startDate=today();
+  const steps=[];
+  curItems().forEach(it=>{const exs=it.ex||[[it.x,it.xs]];
+    steps.push({k:'study',it});
+    exs.forEach((e,j)=>steps.push({k:'repeat',it,s:e,j}));
+    steps.push({k:'choice',it});
+  });
+  (P.review||[]).slice(0,2).forEach(n=>{const it={...ITEMS[n-1],n};const e=(it.ex||[[it.x,it.xs]])[0];steps.push({k:'study',it,review:true});steps.push({k:'repeat',it,s:e,j:0,review:true})});
+  S={steps,i:0,end:Date.now()+SESSION_MIN*60000,timeUp:false};
+  startTimer(()=>{S.timeUp=true});step();
+}
+function startTimer(onEnd){stopTimer();timerH=setInterval(()=>{const el=$('#tm');const end=(S&&S.end)||(PX&&PX.end);if(!end)return;const s=Math.max(0,Math.round((end-Date.now())/1000));if(el)el.textContent=`⏱ ${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;if(s===0){stopTimer();if(el)el.textContent='⏱ ¡Tiempo!';onEnd&&onEnd()}},1000)}
+function hdr(){const st=S.steps[S.i];return `<div class="row" style="justify-content:space-between"><span class="pill">${st.review?'Repaso':'Expresión '+st.it.n} · ${S.i+1}/${S.steps.length}</span><span id="tm" class="timer"></span></div><div class="bar"><div style="width:${S.i/S.steps.length*100}%"></div></div>`}
+function next(){S.i++;if(S.i>=S.steps.length||S.timeUp){finishPractice();return}step()}
 function step(){
-  const {k,it}=S.steps[S.i]; let h=hdr()+'<div class="card">';
-  const sp=t=>`<button class="sec" style="padding:6px 10px" onclick="speak(${JSON.stringify(t).replace(/"/g,'&quot;')})">🔊</button>`;
-  const P0=it.pr?it.pr[S.steps[S.i].p||0]:[it.x,it.xs,variants(it.e)[0]];
+  const st=S.steps[S.i],{k,it}=st; let h=hdr()+'<div class="card">';
   if(k==='study'){const exs=it.ex||[[it.x,it.xs]];
-    h+=`<p class="muted">Aprende · repite en voz alta la expresión y cada ejemplo</p><div class="row"><div class="expr">${esc(it.e)}</div>${sp(it.e)}</div>
+    h+=`<p class="muted">${st.review?'Repaso obligatorio · ':''}Significado y uso</p><div class="row"><div class="expr">${esc(it.e)}</div>${sp(it.e)}</div>
     <p style="margin-top:6px">${esc(it.m)}</p><p class="muted">${esc(it.t)}</p>
     ${exs.map((e,j)=>`<div style="margin-top:10px;display:flex;gap:8px;align-items:flex-start">${sp(e[0])}<div><b>${j+1}.</b> “${esc(e[0])}”<br><span class="muted"><i>${esc(e[1])}</i></span></div></div>`).join('')}
-    <button class="full" onclick="next()">Ya los repetí en voz alta ✓</button>`}
-  if(k==='choice'){const opts=shuffle([it,...shuffle(ITEMS.filter(o=>o.e!==it.e)).slice(0,3)]);
-    h+=`<p class="muted">Ejercicio 1 · ¿Qué expresión completa la frase?</p><p style="font-size:17px;margin-top:6px">“${esc(blankIt(P0[0],P0[2]))}”</p><p class="muted"><i>${esc(P0[1])}</i></p>
+    <button class="full" onclick="next()">Entendido → repetir ejemplos</button>`}
+  if(k==='repeat'){
+    h+=`<p class="muted">Escucha y repite en voz alta${st.review?'':' · ejemplo '+(st.j+1)}</p><div class="expr" style="font-size:16px">${esc(it.e)}</div>
+    <p style="font-size:19px;margin-top:10px">“${esc(st.s[0])}”</p><p class="muted"><i>${esc(st.s[1])}</i></p>
+    <div class="row" style="margin-top:10px"><button class="sec" onclick="speak(${js(st.s[0])})">🔊 Escuchar</button><button class="sec" onclick="speak(${js(st.s[0])},.6)">🐢 Lento</button></div>
+    ${SR?`<button class="full" id="mic" onclick="repeatMic()">🎤 Repetir (habla ahora)</button>`:`<button class="full" onclick="next()">Ya lo repetí en voz alta 2 veces ✓</button><p class="muted" style="margin-top:6px"><small>Tu navegador no permite verificar la voz; usa Chrome para la verificación.</small></p>`}
+    <div id="fb"></div>`;st.tries=0}
+  if(k==='choice'){const ex=(it.pr||[])[Math.floor(Math.random()*(it.pr||[]).length)]||[it.x,it.xs,variants(it.e)[0]];st.ex=ex;
+    const opts=shuffle([it,...shuffle(ITEMS.filter(o=>o.e!==it.e)).slice(0,3)]);
+    h+=`<p class="muted">Chequeo rápido · ¿Qué expresión completa la frase?</p><p style="font-size:17px;margin-top:6px">“${esc(blankIt(ex[0],ex[2]))}”</p><p class="muted"><i>${esc(ex[1])}</i></p>
     ${opts.map(o=>`<button class="opt" onclick="pick(this,${o.e===it.e})">${esc(o.e)}</button>`).join('')}<div id="fb"></div>`}
-  if(k==='blank'){h+=`<p class="muted">Ejercicio 2 · Escribe la parte que falta</p><p style="font-size:17px;margin-top:6px">“${esc(blankIt(P0[0],P0[2]))}”</p><p class="muted"><i>${esc(P0[1])}</i></p>
-    <input id="ans" autocomplete="off" autocapitalize="off" placeholder="Escribe la expresión…"><button class="full" onclick="checkBlank()">Revisar</button><div id="fb"></div>`}
-  if(k==='translate'){h+=`<p class="muted">Ejercicio 3 · Tradúcelo al inglés (escribe o dicta)</p><p style="font-size:17px;margin-top:6px">“${esc(P0[1])}”</p>
-    <textarea id="ans" rows="2" placeholder="Escribe en inglés…"></textarea><div class="row" style="margin-top:8px"><button class="sec" onclick="listen('#ans')">🎤 Dictar</button><button onclick="checkTr()">Revisar</button></div><div id="fb"></div>`}
-  if(k==='dictation'){h+=`<p class="muted">Ejercicio 4 · Escucha y escribe exactamente lo que oyes</p>
-    <div class="row" style="margin-top:8px"><button onclick="speak(${JSON.stringify(P0[0]).replace(/"/g,'&quot;')})">🔊 Escuchar</button><button class="sec" onclick="speakSlow(${JSON.stringify(P0[0]).replace(/"/g,'&quot;')})">🐢 Más lento</button></div>
-    <textarea id="ans" rows="2" placeholder="Escribe lo que escuchaste…"></textarea><button class="full" onclick="checkDict()">Revisar</button><div id="fb"></div>`}
-  if(k==='own'){h+=`<p class="muted">Tu turno · Crea tu propia frase con la expresión (sobre tu vida o tu trabajo) y dila en voz alta</p><div class="expr" style="font-size:20px">${esc(it.e)}</div>
-    <textarea id="ans" rows="3" placeholder="Tu frase en inglés…"></textarea><div class="row" style="margin-top:8px"><button class="sec" onclick="listen('#ans')">🎤 Dictar</button><button onclick="checkOwn()">Revisar</button></div><div id="fb"></div>`}
-  h+='</div>';app().innerHTML=h;if(k==='dictation')setTimeout(()=>speak(P0[0]),400);
+  h+='</div>';app().innerHTML=h;
+  if(k==='repeat')setTimeout(()=>speak(st.s[0]),300);
 }
+function repeatMic(){const st=S.steps[S.i];const btn=$('#mic');btn.disabled=true;btn.textContent='🎙 Escuchando…';
+  listen(alts=>{btn.disabled=false;btn.textContent='🎤 Repetir otra vez';st.tries++;
+    const ok=alts&&alts.some(a=>close(a,st.s[0],0.25));
+    const heard=alts&&alts[0]?`<br><span class="muted">Te entendí: “${esc(alts[0])}”</span>`:'<br><span class="muted">No te escuché. Revisa el permiso del micrófono.</span>';
+    $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Bien pronunciado! ✔':'Casi. Escucha de nuevo y repite.'}${heard}</div>`+
+      (ok?`<button class="full" onclick="next()">Siguiente</button>`:(st.tries>=3?`<button class="full sec" onclick="next()">Continuar (lo practicaré más)</button>`:''));
+    if(ok)setTimeout(()=>{const b=document.querySelector('#fb button');b&&b.focus()},50)})}
 function blankIt(sent,ans){const i=sent.toLowerCase().indexOf(String(ans).toLowerCase());return i<0?sent:sent.slice(0,i)+'_____'+sent.slice(i+ans.length)}
-function speakSlow(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.6;speechSynthesis.speak(u)}catch(e){}}
-function cur(){const st=S.steps[S.i],it=st.it;return it.pr?it.pr[st.p||0]:[it.x,it.xs,variants(it.e)[0]]}
-function again(k){const st=S.steps[S.i];S.steps.push({k,it:st.it,p:st.p,review:st.review})}
-function pick(btn,ok){document.querySelectorAll('.opt').forEach(b=>b.disabled=true);const it=S.steps[S.i].it,p=cur();
-  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Correcto!':'La respuesta es: <b>'+esc(it.e)+'</b>'}<br>“${esc(p[0])}”</div><button class="full" onclick="next()">Siguiente</button>`;
-  if(!ok)again('choice')}
-function checkBlank(){const p=cur(),ok=close($('#ans').value,p[2],0.12);
-  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Correcto!':'Respuesta: <b>'+esc(p[2])+'</b>'}<br>“${esc(p[0])}”</div><button class="full" onclick="next()">Siguiente</button>`;
-  if(!ok)again('blank')}
-function checkDict(){const p=cur(),ok=close($('#ans').value,p[0],0.15);
-  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Muy bien, lo entendiste!':'Esto era lo que decía:'}<br><b>${esc(p[0])}</b><br><span class="muted">${esc(p[1])}</span></div><button class="full" onclick="next()">Siguiente</button>`;
-  if(!ok)again('dictation')}
-function checkTr(){const p=cur(),u=$('#ans').value,ok=close(u,p[0],0.2);
-  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Muy bien!':'Revisa la versión natural:'}<br><b>${esc(p[0])}</b></div><div class="row"><button class="sec" onclick="speak(${JSON.stringify(p[0]).replace(/"/g,'&quot;')})">🔊 Escuchar</button><button onclick="next()">Siguiente</button></div>`;
-}
-function checkOwn(){const it=S.steps[S.i].it,u=norm($('#ans').value);const has=variants(it.e).some(v=>u.includes(norm(v).split(' ').slice(0,2).join(' ')));
-  $('#fb').innerHTML=`<div class="fb ${has&&u.split(' ').length>=4?'good':'nope'}">${has&&u.split(' ').length>=4?'Bien. Ahora dila en voz alta 2 veces.':'Tu frase debe incluir la expresión y tener al menos 4 palabras.'}</div>${has&&u.split(' ').length>=4?'<button class="full" onclick="next()">Siguiente</button>':''}`}
-async function finishPractice(){clearInterval(timerH);
-  if(!P.practiceDays.includes(today()))P.practiceDays.push(today());await push();
-  app().innerHTML=`<div class="card"><h2>Práctica completada ✔</h2><p class="muted">Ahora haz la prueba de dominio para sumar una aprobación.</p><button class="full" onclick="startTest()">Prueba de dominio</button><button class="full sec" onclick="home()">Volver al inicio</button></div>`}
+function pick(btn,ok){document.querySelectorAll('.opt').forEach(b=>b.disabled=true);const st=S.steps[S.i];
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Correcto!':'La respuesta es: <b>'+esc(st.it.e)+'</b>'}<br>“${esc(st.ex[0])}”</div><button class="full" onclick="next()">Siguiente</button>`;
+  if(!ok)S.steps.push({k:'repeat',it:st.it,s:[st.ex[0],st.ex[1]],j:0})}
+async function finishPractice(){stopTimer();
+  if(!P.practiceDays.includes(today()))P.practiceDays.push(today());await push();S=null;
+  app().innerHTML=`<div class="card"><h2>Práctica completada ✔</h2><p class="muted">Ahora haz la prueba de dominio para sumar una aprobación.</p><button class="full" onclick="startTest()">Prueba de dominio</button><button class="full sec" onclick="home()">Menú</button></div>`}
 
-/* ---------- mastery test ---------- */
+/* mastery test: 2 preguntas por expresión */
 let T=null;
-function blankQ(it){for(const v of variants(it.e)){const nv=norm(v);const words=it.x.split(/\s+/);
-  const nx=norm(it.x); const idx=nx.indexOf(nv); if(idx>=0&&nv.length>2){
-    // rebuild blank on original sentence (approximate by regex, case-insensitive)
-    const re=new RegExp(v.replace(/[.*+?^$(){}|[\]\\]/g,'\\$&').replace(/'/g,"['’]").replace(/\s+/g,'[\\s,]+'),'i');
-    if(re.test(it.x)) return {q:it.x.replace(re,'_____'),a:[v],hint:it.xs}; }}
-  return null}
 function startTest(){if(!P.startDate)P.startDate=today();
-  const qs=[];blockItems(P.currentBlock).forEach(it=>{
+  const qs=[];curItems().forEach(it=>{
     qs.push({type:'es',it,q:`Escribe en inglés la expresión que significa: “${it.t}”`,a:variants(it.e)});
-    let b=null;if(it.ex&&it.ex.length>2){const e=it.ex[1+Math.floor(Math.random()*2)];for(const v0 of variants(it.e)){const v=v0.replace(/[?!.,]+$/,'');const bs=blankIt(e[0],v);if(bs!==e[0]){b={q:bs,a:[v],hint:e[1]};break}}}
-    if(!b)b=blankQ(it); qs.push(b?{type:'blank',it,q:'Completa la frase:',s:b.q,a:b.a,hint:b.hint}:{type:'tr',it,q:'Traduce al inglés:',s:it.xs,a:[it.x]});
+    let b=null;const pool=shuffle([...(it.ex||[]).slice(1),...(it.pr||[]).map(p=>[p[0],p[1]])]);
+    for(const e of pool){for(const v0 of variants(it.e)){const v=v0.replace(/[?!.,]+$/,'');const bs=blankIt(e[0],v);if(bs!==e[0]){b={q:bs,a:[v],hint:e[1]};break}}if(b)break}
+    qs.push(b?{type:'blank',it,q:'Completa la frase:',s:b.q,a:b.a,hint:b.hint}:{type:'tr',it,q:'Traduce al inglés:',s:it.xs,a:[it.x]});
   });
   T={qs:shuffle(qs),i:0,score:0};testStep()}
 function testStep(){const q=T.qs[T.i];
-  app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">Prueba · ${T.i+1}/10</span><span class="pill">Aciertos: ${T.score}</span></div>
+  app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">Prueba · ${T.i+1}/${T.qs.length}</span><span class="pill">Aciertos: ${T.score}</span></div>
   <div class="card"><p>${esc(q.q)}</p>${q.s?`<p style="font-size:17px;margin-top:8px">“${esc(q.s)}”</p>`:''}${q.hint?`<p class="muted"><i>${esc(q.hint)}</i></p>`:''}
-  <input id="ans" autocomplete="off" autocapitalize="off" placeholder="Tu respuesta"><button class="full" onclick="grade()">Responder</button><div id="fb"></div></div>`;
+  <input id="ans" autocomplete="off" autocapitalize="off" placeholder="Tu respuesta"><button class="full" id="gb" onclick="grade()">Responder</button><div id="fb"></div></div>`;
   $('#ans').focus();$('#ans').onkeydown=e=>{if(e.key==='Enter')grade()}}
-function grade(){const q=T.qs[T.i],u=$('#ans').value;if(!u.trim())return;const ok=q.a.some(a=>close(u,a,q.type==='tr'?0.2:0.12));if(ok)T.score++;
-  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Correcto!':'Respuesta: <b>'+esc(q.a[0])+'</b>'}</div><button class="full" onclick="nextQ()">${T.i<9?'Siguiente':'Ver resultado'}</button>`;
-  document.querySelector('#fb button').focus();$('#ans').disabled=true;document.querySelectorAll('.card>button')[0].disabled=true}
+function grade(){const q=T.qs[T.i],u=$('#ans').value;if(!u.trim()||$('#ans').disabled)return;const ok=q.a.some(a=>close(u,a,q.type==='tr'?0.2:0.12));if(ok)T.score++;
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Correcto!':'Respuesta: <b>'+esc(q.a[0])+'</b>'}</div><button class="full" onclick="nextQ()">${T.i<T.qs.length-1?'Siguiente':'Ver resultado'}</button>`;
+  document.querySelector('#fb button').focus();$('#ans').disabled=true;$('#gb').disabled=true}
 async function nextQ(){T.i++;if(T.i<T.qs.length){testStep();return}
-  const b=P.currentBlock,t=today(),pass=T.score>=PASS;P.history.push({date:t,block:b,score:T.score});
+  const b=P.currentBlock,t=today(),n=T.qs.length,need=Math.ceil(n*PASS_RATIO),pass=T.score>=need;P.history.push({date:t,block:b,score:T.score,of:n});
   if(!P.practiceDays.includes(t))P.practiceDays.push(t);
   let msg='';
   if(pass){P.approvals[b]=P.approvals[b]||[];if(!P.approvals[b].includes(t))P.approvals[b].push(t);
-    if(P.approvals[b].length>=2){P.currentBlock=b+1;P.approvals[P.currentBlock]=[];
-      const rv=new Set(blockItems(b).map(i=>i.n));P.review=(P.review||[]).filter(n=>!rv.has(n));
-      msg=`🎉 <b>¡Bloque ${b} dominado!</b> Desbloqueaste las expresiones ${b*5+1}–${b*5+5}.`}
-    else msg=`✔ Aprobaste (${T.score}/10). Vuelve <b>mañana</b> y aprueba otra vez para desbloquear las siguientes 5.`}
-  else msg=`✖ ${T.score}/10. Necesitas ${PASS}/10. Repasa y vuelve a intentarlo: sigues en el bloque ${b}.`;
+    if(P.approvals[b].length>=2){const done=curItems().map(i=>i.n);P.currentBlock=b+1;P.blockStart+=BLOCK;P.approvals[P.currentBlock]=[];
+      P.review=(P.review||[]).filter(x=>!done.includes(x));
+      msg=`🎉 <b>¡Bloque ${b} dominado!</b> Desbloqueaste las expresiones ${P.blockStart}–${Math.min(P.blockStart+BLOCK-1,NITEMS)}.`}
+    else msg=`✔ Aprobaste (${T.score}/${n}). Vuelve <b>mañana</b> y aprueba otra vez para desbloquear las siguientes ${BLOCK}.`}
+  else msg=`✖ ${T.score}/${n}. Necesitas ${need}/${n}. Repasa y vuelve a intentarlo.`;
   await push();
-  app().innerHTML=`<div class="card"><h2>Resultado</h2><p>${msg}</p><p class="muted" style="margin-top:8px">${esc(syncMsg)}</p><button class="full" onclick="home()">Inicio</button></div>`}
+  app().innerHTML=`<div class="card"><h2>Resultado</h2><p>${msg}</p><p class="muted" style="margin-top:8px">${esc(syncMsg)}</p><button class="full" onclick="home()">Menú</button></div>`}
+
+/* ---------- Questions (italki sesión 2) ---------- */
+/* Método de la sesión 2: leer, empezar a hablar en 5 s con una frase de inicio, hablar 90 s, grabarse, añadir un detalle real; 3 preguntas al día */
+const STARTERS=["That's a good question. Let me think…","Let me put it this way…","Just to make sure, you're asking about…?"];
+let lastQ=-1,QT=null,REC=null,recChunks=[];
+const qCount=()=>{try{const o=JSON.parse(localStorage.getItem('qday')||'{}');return o.d===today()?o.n:0}catch(e){return 0}};
+const qInc=()=>{try{localStorage.setItem('qday',JSON.stringify({d:today(),n:qCount()+1}))}catch(e){}};
+function qHome(){
+  clearInterval(QT);
+  let h=`<div class="row" style="justify-content:space-between"><h1>💬 Questions</h1><button class="sec" onclick="home()">← Menú</button></div>`;
+  if(!QUESTIONS.length){app().innerHTML=h+`<div class="card"><p class="muted">Aún no hay preguntas cargadas (questions.json).</p></div>`;return}
+  const n=qCount();
+  h+=`<div class="card"><div class="row" style="justify-content:space-between"><span class="pill">Hoy: ${Math.min(n,3)}/3 preguntas</span>${n>=3?'<span class="pill" style="color:var(--ok)">✔ Meta del día</span>':''}</div>
+  <p class="muted" style="margin-top:8px">Pulsa el botón: empieza a hablar en <b>5 segundos</b>, arranca con una frase de inicio, habla <b>90 segundos</b> y añade <b>un detalle real</b> (no "my city is nice", sino algo concreto).</p>
+  <div id="qbox"></div><button class="full" id="qbtn" onclick="randomQ()">🎲 Mostrar pregunta</button></div>
+  <div class="card"><b>Frases de inicio</b>${STARTERS.map(s=>`<div class="row" style="margin-top:6px">${sp(s)}<span>${esc(s)}</span></div>`).join('')}</div>`;
+  app().innerHTML=h;
+}
+function randomQ(){clearInterval(QT);stopRec();let i;do{i=Math.floor(Math.random()*QUESTIONS.length)}while(QUESTIONS.length>1&&i===lastQ);lastQ=i;const en=QUESTIONS[i];
+  $('#qbtn').textContent='🎲 Otra pregunta';
+  $('#qbox').innerHTML=`<span class="pill">Pregunta ${i+1} de ${QUESTIONS.length}</span><div class="qbig">${esc(en)}</div><div class="row">${sp(en)}
+    ${window.MediaRecorder?`<button class="sec" id="recb" onclick="toggleRec()">⏺ Grabarme</button>`:''}</div>
+  <div class="timer" id="qt" style="font-size:22px;margin-top:12px"></div><div id="recout"></div>`;
+  let t=5,phase='prep';const el=$('#qt');el.textContent=`Empieza a hablar en ${t}…`;
+  QT=setInterval(()=>{t--;if(phase==='prep'){if(t>0){el.textContent=`Empieza a hablar en ${t}…`}else{phase='talk';t=90;el.textContent='🗣 Habla: 1:30'}}
+    else{el.textContent=t>0?`🗣 Habla: ${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`:'✔ ¡90 segundos! Bien hecho.';if(t<=0){clearInterval(QT);stopRec();qInc();const p=document.querySelector('.pill');if(p)p.textContent=`Hoy: ${Math.min(qCount(),3)}/3 preguntas`}}},1000)}
+async function toggleRec(){if(REC&&REC.state==='recording'){stopRec();return}
+  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});recChunks=[];REC=new MediaRecorder(st);
+    REC.ondataavailable=e=>recChunks.push(e.data);
+    REC.onstop=()=>{st.getTracks().forEach(t=>t.stop());const url=URL.createObjectURL(new Blob(recChunks,{type:REC.mimeType}));const o=$('#recout');if(o)o.innerHTML=`<p class="muted" style="margin-top:10px">Escúchate (no se guarda):</p><audio controls src="${url}" style="width:100%"></audio>`;const b=$('#recb');if(b)b.textContent='⏺ Grabarme de nuevo'};
+    REC.start();$('#recb').textContent='⏹ Detener grabación'}catch(e){alert('No se pudo usar el micrófono.')}}
+function stopRec(){try{if(REC&&REC.state==='recording')REC.stop()}catch(e){}}
+
+/* ---------- Pronunciation (italki sesión 3) ---------- */
+let PX=null;
+function pronHome(){
+  let h=`<div class="row" style="justify-content:space-between"><h1>🗣 Pronunciation</h1><button class="sec" onclick="home()">← Menú</button></div>`;
+  if(!PRON.length){app().innerHTML=h+`<div class="card"><p class="muted">Aún no hay contracciones cargadas (pronunciation.json).</p></div>`;return}
+  h+=`<div class="card"><h2>1 · Elige una contracción</h2><div>${PRON.map((c,i)=>`<button class="chip" onclick="pronShow(${i})">${esc(c.c)}</button>`).join('')}</div><div id="pbox"></div></div>
+  <div class="card"><h2>2 · Ejercicio de oído</h2><p class="muted">Escucharás 5 expresiones. Elige de la lista cuál oíste.</p><button class="full" onclick="startEar()">▶ Empezar (5 audios)</button></div>`;
+  app().innerHTML=h;
+}
+function pronShow(i){const c=PRON[i];document.querySelectorAll('.chip').forEach((b,j)=>b.classList.toggle('on',j===i));
+  $('#pbox').innerHTML=`<div style="margin-top:14px"><div class="row"><div class="expr">${esc(c.c)}</div>${sp(c.c)}</div>
+  <p class="muted">Forma completa: <b>${esc(c.full||'')}</b>${c.sound?' · suena como <b>'+esc(c.sound)+'</b>':''}</p><p class="muted"><small>Escucha cada ejemplo y repítelo: primero lento, luego a velocidad natural.</small></p>
+  ${c.ex.slice(0,4).map((e,j)=>`<div style="margin-top:10px;display:flex;gap:8px;align-items:flex-start">${sp(e[0])}<div><b>${j+1}.</b> “${esc(e[0])}”${e[1]?`<br><span class="muted"><i>${esc(e[1])}</i></span>`:''}<div><button class="sec" style="padding:2px 8px;margin-top:4px;font-size:12px" onclick="speak(${js(e[0])},.6)">🐢 lento</button></div></div></div>`).join('')}</div>`}
+/* pool de audios: cada ejemplo con su contracción */
+const earPool=()=>PRON.flatMap(c=>c.ex.map(e=>({c:c.c,s:e[0],es:e[1]||''})));
+function makeEarQs(n){const pool=shuffle(earPool());const out=[];const used=new Set();
+  for(const x of pool){if(out.length>=n)break;if(used.has(x.s))continue;used.add(x.s);
+    const others=shuffle(pool.filter(o=>o.c!==x.c&&!used.has(o.s))).slice(0,4);
+    out.push({...x,opts:shuffle([x,...others])})}
+  return out}
+let E=null;
+function startEar(){E={qs:makeEarQs(5),i:0,score:0,exam:false};earStep()}
+function earStep(){const q=E.qs[E.i];
+  app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">${E.exam?'Examen':'Oído'} · ${E.i+1}/${E.qs.length}</span>${E.exam?'<span id="tm" class="timer"></span>':`<span class="pill">Aciertos: ${E.score}</span>`}</div>
+  <div class="card"><p class="muted">Escucha y elige la expresión que oíste.</p>
+  <div class="row" style="margin-top:10px"><button onclick="speak(${js(q.s)})">🔊 Escuchar</button>${E.exam?'':`<button class="sec" onclick="speak(${js(q.s)},.6)">🐢 Lento</button>`}</div>
+  ${q.opts.map((o,j)=>`<button class="opt" onclick="earPick(${j})">${esc(o.s)}</button>`).join('')}<div id="fb"></div></div>`;
+  setTimeout(()=>speak(q.s),300)}
+function earPick(j){const q=E.qs[E.i],o=q.opts[j],ok=o.s===q.s;
+  if(!ok&&!E.exam){document.querySelectorAll('.opt')[j].disabled=true;$('#fb').innerHTML=`<div class="fb nope">No es esa. Escucha otra vez.</div>`;q.miss=true;return}
+  document.querySelectorAll('.opt').forEach(b=>b.disabled=true);
+  if(ok&&!q.miss)E.score++; if(!ok)E.fails=(E.fails||[]).concat(q.c);
+  $('#fb').innerHTML=`<div class="fb ${ok?'good':'nope'}">${ok?'¡Correcto! ✔':'Incorrecto.'} Escuchaste:<br><b style="font-size:18px">${esc(q.s)}</b><br><span class="muted">Contracción: <b>${esc(q.c)}</b>${q.es?'<br>'+(q.es.startsWith('Rhymes')?'':'Forma completa: ')+'<i>'+esc(q.es)+'</i>':''}</span></div>
+  <button class="full" onclick="earNext()">${E.i<E.qs.length-1?'Siguiente':'Ver resultado'}</button>`}
+async function earNext(){E.i++;if(E.i<E.qs.length&&!(E.exam&&E.timeUp)){earStep();return}
+  if(E.exam){await finishPronExam();return}
+  app().innerHTML=`<div class="card"><h2>Resultado</h2><p>Acertaste <b>${E.score}/${E.qs.length}</b> a la primera.</p><button class="full" onclick="startEar()">Otra ronda</button><button class="full sec" onclick="pronHome()">Volver</button></div>`}
+
+/* ---------- Examen de Pronunciation (domingo, exigente) ---------- */
+function startPronExam(){if(!PRON.length){alert('Faltan las contracciones (pronunciation.json).');return}
+  E={qs:makeEarQs(EXAM_PRON_N),i:0,score:0,exam:true,timeUp:false,fails:[]};
+  PX={end:Date.now()+EXAM_PRON_MIN*60000};S=null;startTimer(()=>{E.timeUp=true});earStep()}
+async function finishPronExam(){stopTimer();const t=today(),total=E.qs.length,score=E.score;
+  const code=await sha6(`PRON|${score}|${total}|${t}|${SALT}`);
+  P.pronExams[t]={score,total,code,fails:[...new Set(E.fails)]};PX=null;await push();
+  const pass=score>=Math.ceil(total*EXAM_PRON_PASS);
+  app().innerHTML=`<div class="card"><h2>Examen de Pronunciation</h2><p><b>${score}/${total}</b> ${pass?'✔ (≥80%)':'✖ (necesitas 80%)'}</p>
+  <p style="margin-top:8px">Código de resultado para Claude: <b style="font-size:20px">${code}</b></p>
+  ${P.pronExams[t].fails.length?`<p class="muted">Fallaste: ${P.pronExams[t].fails.map(esc).join(', ')}</p>`:''}
+  <p class="muted" style="margin-top:6px">Ahora sigue con la sesión de Vocabulary con Claude y dale este código.</p><button class="full" onclick="home()">Menú</button></div>`}
 
 /* ---------- help ---------- */
-function howto(){app().innerHTML=`<h1>¿Cómo funciona?</h1><p class="muted">No avanzas por días: avanzas cuando dominas tus 5 expresiones.</p>
-  <div class="card" style="padding:8px">${$('#flow').innerHTML}</div>
-  <div class="card"><p class="muted"><b>Tip:</b> si un día no practicas no pasa nada malo, simplemente no avanzas. Si fallas un ejercicio, vuelve a salir al final de la práctica. Las expresiones que falles el domingo quedan en <b>Repaso obligatorio</b>.</p></div>
+function howto(){app().innerHTML=`<h1>¿Cómo funciona?</h1>
+  <div class="card"><h2>📘 Vocabulary (15 min/día)</h2><p class="muted">Bloques de ${BLOCK} expresiones. Para cada una: significado y 3 ejemplos con audio → repites cada ejemplo en voz alta (el micrófono lo verifica) → un chequeo rápido. Luego la <b>prueba de dominio</b> (6 preguntas, ≥5 correctas). Con 2 aprobaciones en días distintos desbloqueas las siguientes ${BLOCK}.</p></div>
+  <div class="card"><h2>💬 Questions</h2><p class="muted">Las 30 preguntas de italki (sesión 2). Pulsa el botón y sale una al azar: empiezas a hablar en 5 s con una frase de inicio, hablas 90 s (puedes grabarte y escucharte) y añades un detalle real. Meta: 3 preguntas al día.</p></div>
+  <div class="card"><h2>🗣 Pronunciation</h2><p class="muted">Contracciones de la sesión 3: 4 ejemplos con audio por contracción y un ejercicio de oído de 5 audios.</p></div>
+  <div class="card"><h2>Domingo · examen de 40 min</h2><p class="muted">1) Examen de Pronunciation en la app (${EXAM_PRON_N} audios, ~${EXAM_PRON_MIN} min, sin modo lento, ≥80%). 2) Sesión exigente de Vocabulary con Claude a las 4:00 PM (~25 min). Apruebas solo si pasas ambas y practicaste en la semana; Claude te da el código de desbloqueo.</p></div>
   <button class="full sec" onclick="home()">Volver</button>`}
 
 /* ---------- settings ---------- */
 function settings(){app().innerHTML=`<h1>Configuración</h1>
-  <div class="card"><h2>Token de GitHub</h2><p class="muted">Permite guardar tu progreso en <code>${PATH}</code> para que Telegram y Claude sepan en qué bloque vas. Usa un token <b>fine-grained</b> con acceso solo a <b>${REPO}</b> y permiso <b>Contents: Read and write</b>. Se guarda solo en este celular.</p>
+  <div class="card"><h2>Token de GitHub</h2><p class="muted">Permite guardar tu progreso en <code>${PATH}</code> para que Claude sepa en qué bloque vas. Usa un token <b>fine-grained</b> con acceso solo a <b>${REPO}</b> y permiso <b>Contents: Read and write</b>. Se guarda solo en este dispositivo.</p>
   <input id="tk" type="password" placeholder="github_pat_…" value="${token()?'••••••••':''}"><button class="full" onclick="saveTk()">Guardar token</button></div>
   <div class="card"><h2>Estado</h2><pre style="white-space:pre-wrap;font-size:12px;color:var(--muted)">${esc(JSON.stringify(P,null,1))}</pre></div>
   <button class="full sec" onclick="home()">Volver</button>`}
 async function saveTk(){const v=$('#tk').value.trim();if(v&&!v.startsWith('•')){try{localStorage.setItem('gh_token',v)}catch(e){}}await pull();await push();alert(syncMsg);home()}
 
 /* ---------- boot ---------- */
-(async()=>{try{ITEMS=await (await fetch('items.json',{cache:'no-store'})).json()}catch(e){app().innerHTML='<p>No se pudo cargar la lista.</p>';return}
+const getJSON=async(u,d)=>{try{const r=await fetch(u,{cache:'no-store'});return r.ok?await r.json():d}catch(e){return d}};
+(async()=>{ITEMS=await getJSON('items.json',[]);if(!ITEMS.length){app().innerHTML='<p>No se pudo cargar la lista.</p>';return}
+  QUESTIONS=await getJSON('questions.json',[]);PRON=await getJSON('pronunciation.json',[]);
   await pull();home()})();
 </script>
 </body>

@@ -1,0 +1,338 @@
+[
+ {
+  "c": "gonna",
+  "full": "going to",
+  "sound": "GUH-nuh",
+  "ex": [
+   [
+    "Where are you gonna go today?",
+    "Where are you going to go today?"
+   ],
+   [
+    "I'm gonna call you later.",
+    "I'm going to call you later."
+   ],
+   [
+    "We're gonna deploy on Friday.",
+    "We're going to deploy on Friday."
+   ],
+   [
+    "Are you gonna join the meeting?",
+    "Are you going to join the meeting?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "wanna",
+  "full": "want to",
+  "sound": "WAH-nuh",
+  "ex": [
+   [
+    "What do you wanna do in five years?",
+    "What do you want to do in five years?"
+   ],
+   [
+    "I don't wanna be late.",
+    "I don't want to be late."
+   ],
+   [
+    "Do you wanna grab a coffee?",
+    "Do you want to grab a coffee?"
+   ],
+   [
+    "I wanna learn more about AWS.",
+    "I want to learn more about AWS."
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "hafta",
+  "full": "have to",
+  "sound": "HAF-tuh",
+  "ex": [
+   [
+    "Do you hafta manage a team?",
+    "Do you have to manage a team?"
+   ],
+   [
+    "I hafta finish this report today.",
+    "I have to finish this report today."
+   ],
+   [
+    "We hafta fix this bug first.",
+    "We have to fix this bug first."
+   ],
+   [
+    "You don't hafta come tomorrow.",
+    "You don't have to come tomorrow."
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "needa",
+  "full": "need to",
+  "sound": "NEE-duh",
+  "ex": [
+   [
+    "We're gonna needa decide soon.",
+    "We're going to need to decide soon."
+   ],
+   [
+    "You needa check your email.",
+    "You need to check your email."
+   ],
+   [
+    "I needa talk to my manager.",
+    "I need to talk to my manager."
+   ],
+   [
+    "Do we needa update the database?",
+    "Do we need to update the database?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "gotta",
+  "full": "got to",
+  "sound": "GAH-duh",
+  "ex": [
+   [
+    "I've gotta say, that was a great answer.",
+    "I've got to say, that was a great answer."
+   ],
+   [
+    "I gotta go, see you tomorrow.",
+    "I got to go, see you tomorrow."
+   ],
+   [
+    "You gotta try this restaurant.",
+    "You've got to try this restaurant."
+   ],
+   [
+    "We gotta finish before five.",
+    "We've got to finish before five."
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "shoulda",
+  "full": "should have",
+  "sound": "SHUD-uh",
+  "ex": [
+   [
+    "I shoulda called you yesterday.",
+    "I should have called you yesterday."
+   ],
+   [
+    "You shoulda seen the concert!",
+    "You should have seen the concert!"
+   ],
+   [
+    "We shoulda tested it first.",
+    "We should have tested it first."
+   ],
+   [
+    "She shoulda asked for help.",
+    "She should have asked for help."
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "woulda",
+  "full": "would have",
+  "sound": "WUD-uh",
+  "ex": [
+   [
+    "What wouldja've done differently?",
+    "What would you have done differently?"
+   ],
+   [
+    "I woulda helped if I'd known.",
+    "I would have helped if I had known."
+   ],
+   [
+    "It woulda been easier with Docker.",
+    "It would have been easier with Docker."
+   ],
+   [
+    "I woulda come, but I was busy.",
+    "I would have come, but I was busy."
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "didja",
+  "full": "did you",
+  "sound": "DID-juh",
+  "ex": [
+   [
+    "Didja get a chance to look at it?",
+    "Did you get a chance to look at it?"
+   ],
+   [
+    "Didja have a good weekend?",
+    "Did you have a good weekend?"
+   ],
+   [
+    "Didja see my message?",
+    "Did you see my message?"
+   ],
+   [
+    "Didja finish the code review?",
+    "Did you finish the code review?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "wouldja",
+  "full": "would you",
+  "sound": "WUD-juh",
+  "ex": [
+   [
+    "Wouldja like some coffee?",
+    "Would you like some coffee?"
+   ],
+   [
+    "Wouldja do it again?",
+    "Would you do it again?"
+   ],
+   [
+    "Wouldja send me the link?",
+    "Would you send me the link?"
+   ],
+   [
+    "Wouldja mind sharing your screen?",
+    "Would you mind sharing your screen?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "why'dja",
+  "full": "why did you",
+  "sound": "WHY-juh",
+  "ex": [
+   [
+    "Why'dja leave your last job?",
+    "Why did you leave your last job?"
+   ],
+   [
+    "Why'dja choose software architecture?",
+    "Why did you choose software architecture?"
+   ],
+   [
+    "Why'dja change the plan?",
+    "Why did you change the plan?"
+   ],
+   [
+    "Why'dja move to a new city?",
+    "Why did you move to a new city?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "whaddaya",
+  "full": "what do you",
+  "sound": "WAH-duh-yuh",
+  "ex": [
+   [
+    "Whaddaya do when ya fall behind?",
+    "What do you do when you fall behind?"
+   ],
+   [
+    "Whaddaya think about the new project?",
+    "What do you think about the new project?"
+   ],
+   [
+    "Whaddaya wanna eat tonight?",
+    "What do you want to eat tonight?"
+   ],
+   [
+    "Whaddaya need from me?",
+    "What do you need from me?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "ya",
+  "full": "you",
+  "sound": "yuh",
+  "ex": [
+   [
+    "Where're ya from?",
+    "Where are you from?"
+   ],
+   [
+    "See ya tomorrow!",
+    "See you tomorrow!"
+   ],
+   [
+    "Thank ya for your help.",
+    "Thank you for your help."
+   ],
+   [
+    "How are ya doing today?",
+    "How are you doing today?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "where're",
+  "full": "where are",
+  "sound": "WAIR-er",
+  "ex": [
+   [
+    "Where're ya gonna go today?",
+    "Where are you going to go today?"
+   ],
+   [
+    "Where're the files?",
+    "Where are the files?"
+   ],
+   [
+    "Where're the meeting notes?",
+    "Where are the meeting notes?"
+   ],
+   [
+    "Where're you working now?",
+    "Where are you working now?"
+   ]
+  ],
+  "src": 2
+ },
+ {
+  "c": "busy",
+  "full": "busy (word)",
+  "sound": "BIZ-ee",
+  "ex": [
+   [
+    "I'm busy on Sundays.",
+    "Rhymes with \"dizzy\""
+   ],
+   [
+    "Are you busy right now?",
+    "Rhymes with \"dizzy\""
+   ],
+   [
+    "It was a busy week at work.",
+    "Rhymes with \"dizzy\""
+   ],
+   [
+    "The team is busy with the release.",
+    "Rhymes with \"dizzy\""
+   ]
+  ],
+  "src": 2
+ }
+]
