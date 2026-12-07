@@ -141,7 +141,7 @@ function home(){
   if(sun&&!gate) h+=`<div class="card gate"><b>Hoy es domingo · examen semanal (40 min)</b><p class="muted">1) Examen de Pronunciation en la app (~${EXAM_PRON_MIN} min). 2) Sesión de Vocabulary con Claude a las 4:00 PM (~25 min). Dale a Claude el código de resultado de Pronunciation.</p>
     ${P.pronExams[t]?`<p style="margin-top:6px">Pronunciation hoy: <b>${P.pronExams[t].score}/${P.pronExams[t].total}</b> · código <b>${P.pronExams[t].code}</b></p>`:`<button class="full" onclick="startPronExam()">▶ Examen de Pronunciation</button>`}</div>`;
   h+=`<button class="menu" onclick="vocabHome()"><b>📘 Vocabulary</b><span class="muted">Bloque ${P.currentBlock} · expresiones ${P.blockStart}–${Math.min(P.blockStart+BLOCK-1,NITEMS)} · ${SESSION_MIN} min</span></button>
-  <button class="menu" onclick="qHome()"><b>💬 Questions</b><span class="muted">30 preguntas de italki · 3 al día · 90 s hablando</span></button>
+  <button class="menu" onclick="qHome()"><b>💬 Questions</b><span class="muted">30 preguntas de italki · 3 al día · 2 min hablando</span></button>
   <button class="menu" onclick="pronHome()"><b>🗣 Pronunciation</b><span class="muted">gonna, wanna, hafta, didja… · ejemplos con audio y ejercicio de oído</span></button>`;
   h+=`<div class="card"><p class="muted">${esc(syncMsg||'')}</p><div class="row"><button class="sec" onclick="howto()">❓ ¿Cómo funciona?</button><button class="sec" onclick="settings()">⚙ Configuración</button></div></div>`;
   app().innerHTML=h;
@@ -258,9 +258,10 @@ async function nextQ(){T.i++;if(T.i<T.qs.length){testStep();return}
   app().innerHTML=`<div class="card"><h2>Resultado</h2><p>${msg}</p><p class="muted" style="margin-top:8px">${esc(syncMsg)}</p><button class="full" onclick="home()">Menú</button></div>`}
 
 /* ---------- Questions (italki sesión 2) ---------- */
-/* Método de la sesión 2: leer, empezar a hablar en 5 s con una frase de inicio, hablar 90 s, grabarse, añadir un detalle real; 3 preguntas al día */
+/* Método de la sesión 2: leer, empezar a hablar en 5 s con una frase de inicio, hablar 2 min (pitido al empezar), grabarse, añadir un detalle real; 3 preguntas al día */
 const STARTERS=["That's a good question. Let me think…","Let me put it this way…","Just to make sure, you're asking about…?"];
-let lastQ=-1,QT=null,REC=null,recChunks=[];
+let lastQ=-1,QT=null,REC=null,recChunks=[],ACX=null;
+function beep(f=880,d=0.35){try{ACX=ACX||new (window.AudioContext||window.webkitAudioContext)();if(ACX.state==='suspended')ACX.resume();const o=ACX.createOscillator(),g=ACX.createGain(),t0=ACX.currentTime;o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0.0001,t0);g.gain.exponentialRampToValueAtTime(0.4,t0+0.02);g.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(g).connect(ACX.destination);o.start(t0);o.stop(t0+d+0.05)}catch(e){}}
 const qCount=()=>{try{const o=JSON.parse(localStorage.getItem('qday')||'{}');return o.d===today()?o.n:0}catch(e){return 0}};
 const qInc=()=>{try{localStorage.setItem('qday',JSON.stringify({d:today(),n:qCount()+1}))}catch(e){}};
 function qHome(){
@@ -269,19 +270,19 @@ function qHome(){
   if(!QUESTIONS.length){app().innerHTML=h+`<div class="card"><p class="muted">Aún no hay preguntas cargadas (questions.json).</p></div>`;return}
   const n=qCount();
   h+=`<div class="card"><div class="row" style="justify-content:space-between"><span class="pill">Hoy: ${Math.min(n,3)}/3 preguntas</span>${n>=3?'<span class="pill" style="color:var(--ok)">✔ Meta del día</span>':''}</div>
-  <p class="muted" style="margin-top:8px">Pulsa el botón: empieza a hablar en <b>5 segundos</b>, arranca con una frase de inicio, habla <b>90 segundos</b> y añade <b>un detalle real</b> (no "my city is nice", sino algo concreto).</p>
+  <p class="muted" style="margin-top:8px">Pulsa el botón: empieza a hablar en <b>5 segundos</b> (suena un pitido), arranca con una frase de inicio, habla <b>2 minutos</b> y añade <b>un detalle real</b> (no "my city is nice", sino algo concreto).</p>
   <div id="qbox"></div><button class="full" id="qbtn" onclick="randomQ()">🎲 Mostrar pregunta</button></div>
   <div class="card"><b>Frases de inicio</b>${STARTERS.map(s=>`<div class="row" style="margin-top:6px">${sp(s)}<span>${esc(s)}</span></div>`).join('')}</div>`;
   app().innerHTML=h;
 }
-function randomQ(){clearInterval(QT);stopRec();let i;do{i=Math.floor(Math.random()*QUESTIONS.length)}while(QUESTIONS.length>1&&i===lastQ);lastQ=i;const en=QUESTIONS[i];
+function randomQ(){clearInterval(QT);stopRec();let i;do{i=Math.floor(Math.random()*QUESTIONS.length)}while(QUESTIONS.length>1&&i===lastQ);lastQ=i;const en=QUESTIONS[i];try{ACX=ACX||new (window.AudioContext||window.webkitAudioContext)();if(ACX.state==='suspended')ACX.resume()}catch(e){}
   $('#qbtn').textContent='🎲 Otra pregunta';
   $('#qbox').innerHTML=`<span class="pill">Pregunta ${i+1} de ${QUESTIONS.length}</span><div class="qbig">${esc(en)}</div><div class="row">${sp(en)}
     ${window.MediaRecorder?`<button class="sec" id="recb" onclick="toggleRec()">⏺ Grabarme</button>`:''}</div>
   <div class="timer" id="qt" style="font-size:22px;margin-top:12px"></div><div id="recout"></div>`;
   let t=5,phase='prep';const el=$('#qt');el.textContent=`Empieza a hablar en ${t}…`;
-  QT=setInterval(()=>{t--;if(phase==='prep'){if(t>0){el.textContent=`Empieza a hablar en ${t}…`}else{phase='talk';t=90;el.textContent='🗣 Habla: 1:30'}}
-    else{el.textContent=t>0?`🗣 Habla: ${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`:'✔ ¡90 segundos! Bien hecho.';if(t<=0){clearInterval(QT);stopRec();qInc();const p=document.querySelector('.pill');if(p)p.textContent=`Hoy: ${Math.min(qCount(),3)}/3 preguntas`}}},1000)}
+  QT=setInterval(()=>{t--;if(phase==='prep'){if(t>0){el.textContent=`Empieza a hablar en ${t}…`}else{phase='talk';t=120;beep();el.textContent='🔔 ¡Habla ya! 2:00'}}
+    else{el.textContent=t>0?`🗣 Habla: ${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}`:'✔ ¡2 minutos! Bien hecho.';if(t<=0){clearInterval(QT);beep(660,0.5);stopRec();qInc();const p=document.querySelector('.pill');if(p)p.textContent=`Hoy: ${Math.min(qCount(),3)}/3 preguntas`}}},1000)}
 async function toggleRec(){if(REC&&REC.state==='recording'){stopRec();return}
   try{const st=await navigator.mediaDevices.getUserMedia({audio:true});recChunks=[];REC=new MediaRecorder(st);
     REC.ondataavailable=e=>recChunks.push(e.data);
@@ -343,7 +344,7 @@ async function finishPronExam(){stopTimer();const t=today(),total=E.qs.length,sc
 /* ---------- help ---------- */
 function howto(){app().innerHTML=`<h1>¿Cómo funciona?</h1>
   <div class="card"><h2>📘 Vocabulary (15 min/día)</h2><p class="muted">Bloques de ${BLOCK} expresiones. Para cada una: significado y 3 ejemplos con audio → repites cada ejemplo en voz alta (el micrófono lo verifica) → un chequeo rápido. Luego la <b>prueba de dominio</b> (6 preguntas, ≥5 correctas). Con 2 aprobaciones en días distintos desbloqueas las siguientes ${BLOCK}.</p></div>
-  <div class="card"><h2>💬 Questions</h2><p class="muted">Las 30 preguntas de italki (sesión 2). Pulsa el botón y sale una al azar: empiezas a hablar en 5 s con una frase de inicio, hablas 90 s (puedes grabarte y escucharte) y añades un detalle real. Meta: 3 preguntas al día.</p></div>
+  <div class="card"><h2>💬 Questions</h2><p class="muted">Las 30 preguntas de italki (sesión 2). Pulsa el botón y sale una al azar: empiezas a hablar en 5 s con una frase de inicio, hablas 2 min (puedes grabarte y escucharte) y añades un detalle real. Meta: 3 preguntas al día.</p></div>
   <div class="card"><h2>🗣 Pronunciation</h2><p class="muted">Contracciones de la sesión 3: 4 ejemplos con audio por contracción y un ejercicio de oído de 5 audios.</p></div>
   <div class="card"><h2>Domingo · examen de 40 min</h2><p class="muted">1) Examen de Pronunciation en la app (${EXAM_PRON_N} audios, ~${EXAM_PRON_MIN} min, sin modo lento, ≥80%). 2) Sesión exigente de Vocabulary con Claude a las 4:00 PM (~25 min). Apruebas solo si pasas ambas y practicaste en la semana; Claude te da el código de desbloqueo.</p></div>
   <button class="full sec" onclick="home()">Volver</button>`}
