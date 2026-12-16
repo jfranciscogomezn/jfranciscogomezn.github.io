@@ -296,7 +296,7 @@ function pronHome(){
   let h=`<div class="row" style="justify-content:space-between"><h1>🗣 Pronunciation</h1><button class="sec" onclick="home()">← Menú</button></div>`;
   if(!PRON.length){app().innerHTML=h+`<div class="card"><p class="muted">Aún no hay contracciones cargadas (pronunciation.json).</p></div>`;return}
   h+=`<div class="card"><h2>1 · Elige una contracción</h2><div>${PRON.map((c,i)=>`<button class="chip" onclick="pronShow(${i})">${esc(c.c)}</button>`).join('')}</div><div id="pbox"></div></div>
-  <div class="card"><h2>2 · Ejercicio de oído</h2><p class="muted">Escucharás 5 expresiones. Elige de la lista cuál oíste.</p><button class="full" onclick="startEar()">▶ Empezar (5 audios)</button></div>`;
+  <div class="card"><h2>2 · Ejercicio de oído</h2><p class="muted">Escucharás 20 expresiones al azar entre todas las contracciones. Elige de la lista cuál oíste.</p><button class="full" onclick="startEar()">▶ Empezar (20 audios)</button></div>`;
   app().innerHTML=h;
 }
 function pronShow(i){const c=PRON[i];document.querySelectorAll('.chip').forEach((b,j)=>b.classList.toggle('on',j===i));
@@ -323,7 +323,7 @@ function makeEarQsWord(i,n){const c=PRON[i];
     out.push({...x,opts:shuffle([x,...sameWord,...others])})}
   return out}
 let E=null;
-function startEar(){E={qs:makeEarQs(5),i:0,score:0,exam:false,word:null};earStep()}
+function startEar(){E={qs:makeEarQs(20),i:0,score:0,exam:false,word:null};earStep()}
 function startEarWord(i){const c=PRON[i];E={qs:makeEarQsWord(i,c.ex.length),i:0,score:0,exam:false,word:c.c};earStep()}
 function earStep(){const q=E.qs[E.i];
   app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">${E.exam?'Examen':(E.word?'🎯 '+esc(E.word):'Oído')} · ${E.i+1}/${E.qs.length}</span>${E.exam?'<span id="tm" class="timer"></span>':`<span class="pill">Aciertos: ${E.score}</span>`}</div>
