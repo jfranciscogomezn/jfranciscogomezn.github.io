@@ -1,338 +1,1234 @@
 [
- {
-  "c": "gonna",
-  "full": "going to",
-  "sound": "GUH-nuh",
-  "ex": [
-   [
-    "Where are you gonna go today?",
-    "Where are you going to go today?"
-   ],
-   [
-    "I'm gonna call you later.",
-    "I'm going to call you later."
-   ],
-   [
-    "We're gonna deploy on Friday.",
-    "We're going to deploy on Friday."
-   ],
-   [
-    "Are you gonna join the meeting?",
-    "Are you going to join the meeting?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "wanna",
-  "full": "want to",
-  "sound": "WAH-nuh",
-  "ex": [
-   [
-    "What do you wanna do in five years?",
-    "What do you want to do in five years?"
-   ],
-   [
-    "I don't wanna be late.",
-    "I don't want to be late."
-   ],
-   [
-    "Do you wanna grab a coffee?",
-    "Do you want to grab a coffee?"
-   ],
-   [
-    "I wanna learn more about AWS.",
-    "I want to learn more about AWS."
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "hafta",
-  "full": "have to",
-  "sound": "HAF-tuh",
-  "ex": [
-   [
-    "Do you hafta manage a team?",
-    "Do you have to manage a team?"
-   ],
-   [
-    "I hafta finish this report today.",
-    "I have to finish this report today."
-   ],
-   [
-    "We hafta fix this bug first.",
-    "We have to fix this bug first."
-   ],
-   [
-    "You don't hafta come tomorrow.",
-    "You don't have to come tomorrow."
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "needa",
-  "full": "need to",
-  "sound": "NEE-duh",
-  "ex": [
-   [
-    "We're gonna needa decide soon.",
-    "We're going to need to decide soon."
-   ],
-   [
-    "You needa check your email.",
-    "You need to check your email."
-   ],
-   [
-    "I needa talk to my manager.",
-    "I need to talk to my manager."
-   ],
-   [
-    "Do we needa update the database?",
-    "Do we need to update the database?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "gotta",
-  "full": "got to",
-  "sound": "GAH-duh",
-  "ex": [
-   [
-    "I've gotta say, that was a great answer.",
-    "I've got to say, that was a great answer."
-   ],
-   [
-    "I gotta go, see you tomorrow.",
-    "I got to go, see you tomorrow."
-   ],
-   [
-    "You gotta try this restaurant.",
-    "You've got to try this restaurant."
-   ],
-   [
-    "We gotta finish before five.",
-    "We've got to finish before five."
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "shoulda",
-  "full": "should have",
-  "sound": "SHUD-uh",
-  "ex": [
-   [
-    "I shoulda called you yesterday.",
-    "I should have called you yesterday."
-   ],
-   [
-    "You shoulda seen the concert!",
-    "You should have seen the concert!"
-   ],
-   [
-    "We shoulda tested it first.",
-    "We should have tested it first."
-   ],
-   [
-    "She shoulda asked for help.",
-    "She should have asked for help."
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "woulda",
-  "full": "would have",
-  "sound": "WUD-uh",
-  "ex": [
-   [
-    "What wouldja've done differently?",
-    "What would you have done differently?"
-   ],
-   [
-    "I woulda helped if I'd known.",
-    "I would have helped if I had known."
-   ],
-   [
-    "It woulda been easier with Docker.",
-    "It would have been easier with Docker."
-   ],
-   [
-    "I woulda come, but I was busy.",
-    "I would have come, but I was busy."
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "didja",
-  "full": "did you",
-  "sound": "DID-juh",
-  "ex": [
-   [
-    "Didja get a chance to look at it?",
-    "Did you get a chance to look at it?"
-   ],
-   [
-    "Didja have a good weekend?",
-    "Did you have a good weekend?"
-   ],
-   [
-    "Didja see my message?",
-    "Did you see my message?"
-   ],
-   [
-    "Didja finish the code review?",
-    "Did you finish the code review?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "wouldja",
-  "full": "would you",
-  "sound": "WUD-juh",
-  "ex": [
-   [
-    "Wouldja like some coffee?",
-    "Would you like some coffee?"
-   ],
-   [
-    "Wouldja do it again?",
-    "Would you do it again?"
-   ],
-   [
-    "Wouldja send me the link?",
-    "Would you send me the link?"
-   ],
-   [
-    "Wouldja mind sharing your screen?",
-    "Would you mind sharing your screen?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "why'dja",
-  "full": "why did you",
-  "sound": "WHY-juh",
-  "ex": [
-   [
-    "Why'dja leave your last job?",
-    "Why did you leave your last job?"
-   ],
-   [
-    "Why'dja choose software architecture?",
-    "Why did you choose software architecture?"
-   ],
-   [
-    "Why'dja change the plan?",
-    "Why did you change the plan?"
-   ],
-   [
-    "Why'dja move to a new city?",
-    "Why did you move to a new city?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "whaddaya",
-  "full": "what do you",
-  "sound": "WAH-duh-yuh",
-  "ex": [
-   [
-    "Whaddaya do when ya fall behind?",
-    "What do you do when you fall behind?"
-   ],
-   [
-    "Whaddaya think about the new project?",
-    "What do you think about the new project?"
-   ],
-   [
-    "Whaddaya wanna eat tonight?",
-    "What do you want to eat tonight?"
-   ],
-   [
-    "Whaddaya need from me?",
-    "What do you need from me?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "ya",
-  "full": "you",
-  "sound": "yuh",
-  "ex": [
-   [
-    "Where're ya from?",
-    "Where are you from?"
-   ],
-   [
-    "See ya tomorrow!",
-    "See you tomorrow!"
-   ],
-   [
-    "Thank ya for your help.",
-    "Thank you for your help."
-   ],
-   [
-    "How are ya doing today?",
-    "How are you doing today?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "where're",
-  "full": "where are",
-  "sound": "WAIR-er",
-  "ex": [
-   [
-    "Where're ya gonna go today?",
-    "Where are you going to go today?"
-   ],
-   [
-    "Where're the files?",
-    "Where are the files?"
-   ],
-   [
-    "Where're the meeting notes?",
-    "Where are the meeting notes?"
-   ],
-   [
-    "Where're you working now?",
-    "Where are you working now?"
-   ]
-  ],
-  "src": 2
- },
- {
-  "c": "busy",
-  "full": "busy (word)",
-  "sound": "BIZ-ee",
-  "ex": [
-   [
-    "I'm busy on Sundays.",
-    "Rhymes with \"dizzy\""
-   ],
-   [
-    "Are you busy right now?",
-    "Rhymes with \"dizzy\""
-   ],
-   [
-    "It was a busy week at work.",
-    "Rhymes with \"dizzy\""
-   ],
-   [
-    "The team is busy with the release.",
-    "Rhymes with \"dizzy\""
-   ]
-  ],
-  "src": 2
- }
+  {
+    "c": "gonna",
+    "full": "going to",
+    "sound": "GUH-nuh",
+    "ex": [
+      [
+        "Where are you gonna go today?",
+        "Where are you going to go today?"
+      ],
+      [
+        "I'm gonna call you later.",
+        "I'm going to call you later."
+      ],
+      [
+        "We're gonna deploy on Friday.",
+        "We're going to deploy on Friday."
+      ],
+      [
+        "Are you gonna join the meeting?",
+        "Are you going to join the meeting?"
+      ],
+      [
+        "I'm gonna push the fix in five minutes.",
+        "Voy a subir el arreglo en cinco minutos."
+      ],
+      [
+        "She's gonna present the architecture tomorrow.",
+        "Ella va a presentar la arquitectura mañana."
+      ],
+      [
+        "We're gonna need more time for testing.",
+        "Vamos a necesitar más tiempo para las pruebas."
+      ],
+      [
+        "Is he gonna join the standup?",
+        "¿Él va a entrar al standup?"
+      ],
+      [
+        "They're gonna migrate the database next week.",
+        "Ellos van a migrar la base de datos la próxima semana."
+      ],
+      [
+        "I'm not gonna make the client call today.",
+        "No voy a poder entrar a la llamada con el cliente hoy."
+      ],
+      [
+        "You're gonna love the new dashboard.",
+        "Te va a encantar el nuevo dashboard."
+      ],
+      [
+        "What time is the release gonna happen?",
+        "¿A qué hora va a ser el release?"
+      ],
+      [
+        "I'm gonna grab lunch, back in 30.",
+        "Voy a almorzar, vuelvo en 30."
+      ],
+      [
+        "We're gonna run out of time for this sprint.",
+        "Se nos va a acabar el tiempo para este sprint."
+      ],
+      [
+        "Who's gonna review my pull request?",
+        "¿Quién va a revisar mi pull request?"
+      ],
+      [
+        "It's gonna rain this afternoon.",
+        "Va a llover esta tarde."
+      ],
+      [
+        "I'm gonna be on vacation next week.",
+        "Voy a estar de vacaciones la próxima semana."
+      ],
+      [
+        "The server is gonna restart at midnight.",
+        "El servidor se va a reiniciar a medianoche."
+      ],
+      [
+        "She's gonna call you back in ten minutes.",
+        "Ella te va a devolver la llamada en diez minutos."
+      ],
+      [
+        "Are we gonna use Docker for this service?",
+        "¿Vamos a usar Docker para este servicio?"
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "wanna",
+    "full": "want to",
+    "sound": "WAH-nuh",
+    "ex": [
+      [
+        "What do you wanna do in five years?",
+        "What do you want to do in five years?"
+      ],
+      [
+        "I don't wanna be late.",
+        "I don't want to be late."
+      ],
+      [
+        "Do you wanna grab a coffee?",
+        "Do you want to grab a coffee?"
+      ],
+      [
+        "I wanna learn more about AWS.",
+        "I want to learn more about AWS."
+      ],
+      [
+        "Do you wanna pair on this ticket?",
+        "¿Quieres trabajar en pareja en este ticket?"
+      ],
+      [
+        "I don't wanna rush the deployment.",
+        "No quiero apurar el despliegue."
+      ],
+      [
+        "She doesn't wanna change the API contract.",
+        "Ella no quiere cambiar el contrato de la API."
+      ],
+      [
+        "Do you wanna review the design doc first?",
+        "¿Quieres revisar el documento de diseño primero?"
+      ],
+      [
+        "I wanna move to a senior role.",
+        "Quiero pasar a un rol senior."
+      ],
+      [
+        "Do you wanna grab coffee before the meeting?",
+        "¿Quieres tomar un café antes de la reunión?"
+      ],
+      [
+        "We don't wanna break the production build.",
+        "No queremos romper el build de producción."
+      ],
+      [
+        "I wanna understand this bug better.",
+        "Quiero entender mejor este bug."
+      ],
+      [
+        "Do you wanna join us for lunch?",
+        "¿Quieres acompañarnos a almorzar?"
+      ],
+      [
+        "Does he wanna reschedule the demo?",
+        "¿Él quiere reprogramar la demo?"
+      ],
+      [
+        "I wanna improve my English this year.",
+        "Quiero mejorar mi inglés este año."
+      ],
+      [
+        "Do you wanna automate this process?",
+        "¿Quieres automatizar este proceso?"
+      ],
+      [
+        "I don't wanna lose this client.",
+        "No quiero perder a este cliente."
+      ],
+      [
+        "We wanna ship this feature by Friday.",
+        "Queremos lanzar esta funcionalidad para el viernes."
+      ],
+      [
+        "Do you wanna hear my idea for the pipeline?",
+        "¿Quieres escuchar mi idea para el pipeline?"
+      ],
+      [
+        "I wanna double check the logs before we deploy.",
+        "Quiero revisar los logs antes de desplegar."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "hafta",
+    "full": "have to",
+    "sound": "HAF-tuh",
+    "ex": [
+      [
+        "Do you hafta manage a team?",
+        "Do you have to manage a team?"
+      ],
+      [
+        "I hafta finish this report today.",
+        "I have to finish this report today."
+      ],
+      [
+        "We hafta fix this bug first.",
+        "We have to fix this bug first."
+      ],
+      [
+        "You don't hafta come tomorrow.",
+        "You don't have to come tomorrow."
+      ],
+      [
+        "I hafta update the documentation today.",
+        "Tengo que actualizar la documentación hoy."
+      ],
+      [
+        "We hafta talk to the client about the delay.",
+        "Tenemos que hablar con el cliente sobre el retraso."
+      ],
+      [
+        "Does she hafta sign off on this change?",
+        "¿Ella tiene que aprobar este cambio?"
+      ],
+      [
+        "You hafta restart the service after the update.",
+        "Tienes que reiniciar el servicio después de la actualización."
+      ],
+      [
+        "I hafta leave early for a doctor's appointment.",
+        "Tengo que salir temprano por una cita médica."
+      ],
+      [
+        "We hafta review the security policy.",
+        "Tenemos que revisar la política de seguridad."
+      ],
+      [
+        "Do I hafta attend both meetings?",
+        "¿Tengo que asistir a las dos reuniones?"
+      ],
+      [
+        "He hafta finish the migration before he leaves.",
+        "Él tiene que terminar la migración antes de irse."
+      ],
+      [
+        "I hafta buy groceries after work.",
+        "Tengo que comprar mercado después del trabajo."
+      ],
+      [
+        "We hafta fix the pipeline before the demo.",
+        "Tenemos que arreglar el pipeline antes de la demo."
+      ],
+      [
+        "You hafta ask your manager for approval.",
+        "Tienes que pedirle aprobación a tu jefe."
+      ],
+      [
+        "I hafta rewrite this query, it's too slow.",
+        "Tengo que reescribir esta consulta, está muy lenta."
+      ],
+      [
+        "We hafta onboard the new developer this week.",
+        "Tenemos que hacer el onboarding del nuevo desarrollador esta semana."
+      ],
+      [
+        "Do you hafta travel for this project?",
+        "¿Tienes que viajar por este proyecto?"
+      ],
+      [
+        "I hafta clean my inbox, it's a mess.",
+        "Tengo que organizar mi correo, es un desastre."
+      ],
+      [
+        "We hafta decide on the cloud provider soon.",
+        "Tenemos que decidir el proveedor de nube pronto."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "needa",
+    "full": "need to",
+    "sound": "NEE-duh",
+    "ex": [
+      [
+        "We're gonna needa decide soon.",
+        "We're going to need to decide soon."
+      ],
+      [
+        "You needa check your email.",
+        "You need to check your email."
+      ],
+      [
+        "I needa talk to my manager.",
+        "I need to talk to my manager."
+      ],
+      [
+        "Do we needa update the database?",
+        "Do we need to update the database?"
+      ],
+      [
+        "I needa refactor this class, it's too long.",
+        "Necesito refactorizar esta clase, está muy larga."
+      ],
+      [
+        "We needa add more unit tests.",
+        "Necesitamos agregar más pruebas unitarias."
+      ],
+      [
+        "You needa approve the pull request.",
+        "Necesitas aprobar el pull request."
+      ],
+      [
+        "I needa sleep earlier this week.",
+        "Necesito dormir más temprano esta semana."
+      ],
+      [
+        "Do we needa scale the service up?",
+        "¿Necesitamos escalar el servicio?"
+      ],
+      [
+        "She needa present the proposal to the board.",
+        "Ella necesita presentar la propuesta a la junta."
+      ],
+      [
+        "I needa finish this before the standup.",
+        "Necesito terminar esto antes del standup."
+      ],
+      [
+        "We needa clarify the requirements with the client.",
+        "Necesitamos aclarar los requisitos con el cliente."
+      ],
+      [
+        "You needa back up the database first.",
+        "Necesitas respaldar la base de datos primero."
+      ],
+      [
+        "I needa practice my pronunciation more.",
+        "Necesito practicar más mi pronunciación."
+      ],
+      [
+        "We needa set up a staging environment.",
+        "Necesitamos configurar un entorno de staging."
+      ],
+      [
+        "Do you needa help with the deployment script?",
+        "¿Necesitas ayuda con el script de despliegue?"
+      ],
+      [
+        "I needa call my mom tonight.",
+        "Necesito llamar a mi mamá esta noche."
+      ],
+      [
+        "We needa discuss the architecture before coding.",
+        "Necesitamos discutir la arquitectura antes de programar."
+      ],
+      [
+        "He needa improve his test coverage.",
+        "Él necesita mejorar su cobertura de pruebas."
+      ],
+      [
+        "I needa submit the report by Friday.",
+        "Necesito entregar el informe para el viernes."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "gotta",
+    "full": "got to",
+    "sound": "GAH-duh",
+    "ex": [
+      [
+        "I've gotta say, that was a great answer.",
+        "I've got to say, that was a great answer."
+      ],
+      [
+        "I gotta go, see you tomorrow.",
+        "I got to go, see you tomorrow."
+      ],
+      [
+        "You gotta try this restaurant.",
+        "You've got to try this restaurant."
+      ],
+      [
+        "We gotta finish before five.",
+        "We've got to finish before five."
+      ],
+      [
+        "I gotta finish this ticket before five.",
+        "Tengo que terminar este ticket antes de las cinco."
+      ],
+      [
+        "You gotta see the new UI, it's great.",
+        "Tienes que ver la nueva interfaz, está genial."
+      ],
+      [
+        "We gotta fix this before the client notices.",
+        "Tenemos que arreglar esto antes de que el cliente lo note."
+      ],
+      [
+        "I gotta run, my meeting starts now.",
+        "Me tengo que ir, mi reunión empieza ahora."
+      ],
+      [
+        "She's gotta present the results tomorrow.",
+        "Ella tiene que presentar los resultados mañana."
+      ],
+      [
+        "We gotta be careful with this migration.",
+        "Tenemos que tener cuidado con esta migración."
+      ],
+      [
+        "I gotta admit, that was a clever solution.",
+        "Tengo que admitir que esa fue una solución inteligente."
+      ],
+      [
+        "You gotta try the new build, it's faster.",
+        "Tienes que probar el nuevo build, es más rápido."
+      ],
+      [
+        "We gotta get this merged today.",
+        "Tenemos que fusionar esto hoy."
+      ],
+      [
+        "I gotta double-check my calendar.",
+        "Tengo que revisar mi calendario."
+      ],
+      [
+        "He's gotta learn Angular for this project.",
+        "Él tiene que aprender Angular para este proyecto."
+      ],
+      [
+        "We've gotta talk about the budget.",
+        "Tenemos que hablar sobre el presupuesto."
+      ],
+      [
+        "I gotta go pick up my kids.",
+        "Tengo que ir a recoger a mis hijos."
+      ],
+      [
+        "You gotta tell me how that interview went.",
+        "Tienes que contarme cómo te fue en la entrevista."
+      ],
+      [
+        "We gotta improve our response time.",
+        "Tenemos que mejorar nuestro tiempo de respuesta."
+      ],
+      [
+        "I gotta say, the new architecture looks solid.",
+        "Tengo que decir que la nueva arquitectura se ve sólida."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "shoulda",
+    "full": "should have",
+    "sound": "SHUD-uh",
+    "ex": [
+      [
+        "I shoulda called you yesterday.",
+        "I should have called you yesterday."
+      ],
+      [
+        "You shoulda seen the concert!",
+        "You should have seen the concert!"
+      ],
+      [
+        "We shoulda tested it first.",
+        "We should have tested it first."
+      ],
+      [
+        "She shoulda asked for help.",
+        "She should have asked for help."
+      ],
+      [
+        "I shoulda written tests before the deadline.",
+        "Debí haber escrito las pruebas antes de la fecha límite."
+      ],
+      [
+        "We shoulda caught that bug in code review.",
+        "Debimos haber detectado ese bug en la revisión de código."
+      ],
+      [
+        "You shoulda told me about the outage sooner.",
+        "Debiste haberme avisado antes sobre la caída del servicio."
+      ],
+      [
+        "She shoulda asked for more time.",
+        "Ella debió haber pedido más tiempo."
+      ],
+      [
+        "I shoulda backed up the database first.",
+        "Debí haber respaldado la base de datos primero."
+      ],
+      [
+        "We shoulda planned this sprint better.",
+        "Debimos haber planeado mejor este sprint."
+      ],
+      [
+        "You shoulda documented that decision.",
+        "Debiste haber documentado esa decisión."
+      ],
+      [
+        "I shoulda double-checked the config file.",
+        "Debí haber revisado dos veces el archivo de configuración."
+      ],
+      [
+        "We shoulda invited the client to the demo.",
+        "Debimos haber invitado al cliente a la demo."
+      ],
+      [
+        "I shoulda left earlier, traffic was terrible.",
+        "Debí haber salido más temprano, el tráfico estaba terrible."
+      ],
+      [
+        "She shoulda mentioned the risk in the meeting.",
+        "Ella debió haber mencionado el riesgo en la reunión."
+      ],
+      [
+        "You shoulda used a connection pool here.",
+        "Debiste haber usado un pool de conexiones aquí."
+      ],
+      [
+        "We shoulda tested this on staging first.",
+        "Debimos haberlo probado en staging primero."
+      ],
+      [
+        "I shoulda rested more this weekend.",
+        "Debí haber descansado más este fin de semana."
+      ],
+      [
+        "They shoulda given us more context.",
+        "Ellos debieron habernos dado más contexto."
+      ],
+      [
+        "I shoulda practiced this presentation more.",
+        "Debí haber practicado más esta presentación."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "woulda",
+    "full": "would have",
+    "sound": "WUD-uh",
+    "ex": [
+      [
+        "What wouldja've done differently?",
+        "What would you have done differently?"
+      ],
+      [
+        "I woulda helped if I'd known.",
+        "I would have helped if I had known."
+      ],
+      [
+        "It woulda been easier with Docker.",
+        "It would have been easier with Docker."
+      ],
+      [
+        "I woulda come, but I was busy.",
+        "I would have come, but I was busy."
+      ],
+      [
+        "I woulda used Postgres instead of Oracle here.",
+        "Yo habría usado Postgres en vez de Oracle aquí."
+      ],
+      [
+        "We woulda finished sooner with more people.",
+        "Habríamos terminado antes con más personas."
+      ],
+      [
+        "She woulda approved it if you'd asked earlier.",
+        "Ella lo habría aprobado si se lo hubieras pedido antes."
+      ],
+      [
+        "I woulda called you, but my phone died.",
+        "Te habría llamado, pero se me descargó el celular."
+      ],
+      [
+        "We woulda avoided this bug with better tests.",
+        "Habríamos evitado este bug con mejores pruebas."
+      ],
+      [
+        "He woulda joined the call if he'd known.",
+        "Él se habría unido a la llamada si lo hubiera sabido."
+      ],
+      [
+        "I woulda chosen a different cloud provider.",
+        "Yo habría elegido un proveedor de nube diferente."
+      ],
+      [
+        "We woulda shipped faster with CI/CD in place.",
+        "Habríamos lanzado más rápido con CI/CD listo."
+      ],
+      [
+        "I woulda taken the job, but the pay was low.",
+        "Habría tomado el trabajo, pero el salario era bajo."
+      ],
+      [
+        "She woulda loved this new feature.",
+        "A ella le habría encantado esta nueva funcionalidad."
+      ],
+      [
+        "We woulda saved time with better documentation.",
+        "Habríamos ahorrado tiempo con mejor documentación."
+      ],
+      [
+        "I woulda stayed longer, but I was tired.",
+        "Me habría quedado más tiempo, pero estaba cansado."
+      ],
+      [
+        "They woulda hired her if she'd applied sooner.",
+        "La habrían contratado si ella hubiera aplicado antes."
+      ],
+      [
+        "I woulda refactored that module completely.",
+        "Yo habría refactorizado ese módulo por completo."
+      ],
+      [
+        "We woulda noticed the issue with more monitoring.",
+        "Habríamos notado el problema con más monitoreo."
+      ],
+      [
+        "I woulda gone to the party, but I had to work.",
+        "Habría ido a la fiesta, pero tuve que trabajar."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "didja",
+    "full": "did you",
+    "sound": "DID-juh",
+    "ex": [
+      [
+        "Didja get a chance to look at it?",
+        "Did you get a chance to look at it?"
+      ],
+      [
+        "Didja have a good weekend?",
+        "Did you have a good weekend?"
+      ],
+      [
+        "Didja see my message?",
+        "Did you see my message?"
+      ],
+      [
+        "Didja finish the code review?",
+        "Did you finish the code review?"
+      ],
+      [
+        "Didja push the changes to the repo?",
+        "¿Subiste los cambios al repositorio?"
+      ],
+      [
+        "Didja talk to the client this morning?",
+        "¿Hablaste con el cliente esta mañana?"
+      ],
+      [
+        "Didja fix the bug in production?",
+        "¿Arreglaste el bug en producción?"
+      ],
+      [
+        "Didja get any sleep last night?",
+        "¿Dormiste algo anoche?"
+      ],
+      [
+        "Didja enjoy the conference?",
+        "¿Disfrutaste la conferencia?"
+      ],
+      [
+        "Didja check the logs for errors?",
+        "¿Revisaste los logs en busca de errores?"
+      ],
+      [
+        "Didja hear back from the recruiter?",
+        "¿Te respondió el reclutador?"
+      ],
+      [
+        "Didja finish the English exercises today?",
+        "¿Terminaste los ejercicios de inglés hoy?"
+      ],
+      [
+        "Didja set up the new environment?",
+        "¿Configuraste el nuevo entorno?"
+      ],
+      [
+        "Didja like the new design?",
+        "¿Te gustó el nuevo diseño?"
+      ],
+      [
+        "Didja manage to reproduce the issue?",
+        "¿Lograste reproducir el problema?"
+      ],
+      [
+        "Didja have time to review my code?",
+        "¿Tuviste tiempo de revisar mi código?"
+      ],
+      [
+        "Didja call the vendor back?",
+        "¿Le devolviste la llamada al proveedor?"
+      ],
+      [
+        "Didja update your resume yet?",
+        "¿Ya actualizaste tu hoja de vida?"
+      ],
+      [
+        "Didja see the email from the client?",
+        "¿Viste el correo del cliente?"
+      ],
+      [
+        "Didja test it on the new browser?",
+        "¿Lo probaste en el navegador nuevo?"
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "wouldja",
+    "full": "would you",
+    "sound": "WUD-juh",
+    "ex": [
+      [
+        "Wouldja like some coffee?",
+        "Would you like some coffee?"
+      ],
+      [
+        "Wouldja do it again?",
+        "Would you do it again?"
+      ],
+      [
+        "Wouldja send me the link?",
+        "Would you send me the link?"
+      ],
+      [
+        "Wouldja mind sharing your screen?",
+        "Would you mind sharing your screen?"
+      ],
+      [
+        "Wouldja mind reviewing this document?",
+        "¿Te importaría revisar este documento?"
+      ],
+      [
+        "Wouldja help me debug this issue?",
+        "¿Me ayudarías a depurar este problema?"
+      ],
+      [
+        "Wouldja rather work remote or in the office?",
+        "¿Preferirías trabajar remoto o en la oficina?"
+      ],
+      [
+        "Wouldja explain that again, please?",
+        "¿Podrías explicar eso de nuevo, por favor?"
+      ],
+      [
+        "Wouldja like to join the architecture team?",
+        "¿Te gustaría unirte al equipo de arquitectura?"
+      ],
+      [
+        "Wouldja send me the updated schema?",
+        "¿Me enviarías el esquema actualizado?"
+      ],
+      [
+        "Wouldja be free for a quick call?",
+        "¿Estarías disponible para una llamada rápida?"
+      ],
+      [
+        "Wouldja consider using microservices here?",
+        "¿Considerarías usar microservicios aquí?"
+      ],
+      [
+        "Wouldja prefer Java or Node for this?",
+        "¿Preferirías Java o Node para esto?"
+      ],
+      [
+        "Wouldja mind pairing with me this afternoon?",
+        "¿Te importaría trabajar en pareja conmigo esta tarde?"
+      ],
+      [
+        "Wouldja grab lunch with the team today?",
+        "¿Almorzarías con el equipo hoy?"
+      ],
+      [
+        "Wouldja double-check the invoice numbers?",
+        "¿Podrías revisar dos veces los números de factura?"
+      ],
+      [
+        "Wouldja like some feedback on your English?",
+        "¿Te gustaría recibir retroalimentación sobre tu inglés?"
+      ],
+      [
+        "Wouldja hold the meeting until tomorrow?",
+        "¿Podrías posponer la reunión hasta mañana?"
+      ],
+      [
+        "Wouldja ever consider working abroad?",
+        "¿Alguna vez considerarías trabajar en el extranjero?"
+      ],
+      [
+        "Wouldja mind presenting instead of me?",
+        "¿Te importaría presentar en mi lugar?"
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "why'dja",
+    "full": "why did you",
+    "sound": "WHY-juh",
+    "ex": [
+      [
+        "Why'dja leave your last job?",
+        "Why did you leave your last job?"
+      ],
+      [
+        "Why'dja choose software architecture?",
+        "Why did you choose software architecture?"
+      ],
+      [
+        "Why'dja change the plan?",
+        "Why did you change the plan?"
+      ],
+      [
+        "Why'dja move to a new city?",
+        "Why did you move to a new city?"
+      ],
+      [
+        "Why'dja pick Spring Boot over other frameworks?",
+        "¿Por qué elegiste Spring Boot sobre otros frameworks?"
+      ],
+      [
+        "Why'dja cancel the meeting?",
+        "¿Por qué cancelaste la reunión?"
+      ],
+      [
+        "Why'dja rewrite that function?",
+        "¿Por qué reescribiste esa función?"
+      ],
+      [
+        "Why'dja decide to study English?",
+        "¿Por qué decidiste estudiar inglés?"
+      ],
+      [
+        "Why'dja switch to AWS?",
+        "¿Por qué cambiaste a AWS?"
+      ],
+      [
+        "Why'dja delay the release?",
+        "¿Por qué retrasaste el lanzamiento?"
+      ],
+      [
+        "Why'dja miss the standup this morning?",
+        "¿Por qué te perdiste el standup esta mañana?"
+      ],
+      [
+        "Why'dja take that approach?",
+        "¿Por qué tomaste ese enfoque?"
+      ],
+      [
+        "Why'dja quit your last company?",
+        "¿Por qué renunciaste a tu empresa anterior?"
+      ],
+      [
+        "Why'dja merge without review?",
+        "¿Por qué fusionaste sin revisión?"
+      ],
+      [
+        "Why'dja choose Postgres over Oracle?",
+        "¿Por qué elegiste Postgres sobre Oracle?"
+      ],
+      [
+        "Why'dja stay late yesterday?",
+        "¿Por qué te quedaste hasta tarde ayer?"
+      ],
+      [
+        "Why'dja reject that pull request?",
+        "¿Por qué rechazaste ese pull request?"
+      ],
+      [
+        "Why'dja skip the retrospective?",
+        "¿Por qué te saltaste la retrospectiva?"
+      ],
+      [
+        "Why'dja recommend that candidate?",
+        "¿Por qué recomendaste a ese candidato?"
+      ],
+      [
+        "Why'dja change your mind?",
+        "¿Por qué cambiaste de opinión?"
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "whaddaya",
+    "full": "what do you",
+    "sound": "WAH-duh-yuh",
+    "ex": [
+      [
+        "Whaddaya do when ya fall behind?",
+        "What do you do when you fall behind?"
+      ],
+      [
+        "Whaddaya think about the new project?",
+        "What do you think about the new project?"
+      ],
+      [
+        "Whaddaya wanna eat tonight?",
+        "What do you want to eat tonight?"
+      ],
+      [
+        "Whaddaya need from me?",
+        "What do you need from me?"
+      ],
+      [
+        "Whaddaya mean by 'done'?",
+        "¿Qué quieres decir con 'terminado'?"
+      ],
+      [
+        "Whaddaya call this pattern in English?",
+        "¿Cómo llamas a este patrón en inglés?"
+      ],
+      [
+        "Whaddaya expect from this sprint?",
+        "¿Qué esperas de este sprint?"
+      ],
+      [
+        "Whaddaya usually do after work?",
+        "¿Qué haces normalmente después del trabajo?"
+      ],
+      [
+        "Whaddaya recommend for this use case?",
+        "¿Qué recomiendas para este caso de uso?"
+      ],
+      [
+        "Whaddaya think of the new candidate?",
+        "¿Qué piensas del nuevo candidato?"
+      ],
+      [
+        "Whaddaya use for logging in this project?",
+        "¿Qué usas para los logs en este proyecto?"
+      ],
+      [
+        "Whaddaya say we reschedule the demo?",
+        "¿Qué te parece si reprogramamos la demo?"
+      ],
+      [
+        "Whaddaya need to finish this today?",
+        "¿Qué necesitas para terminar esto hoy?"
+      ],
+      [
+        "Whaddaya make of these test results?",
+        "¿Qué opinas de estos resultados de pruebas?"
+      ],
+      [
+        "Whaddaya usually have for breakfast?",
+        "¿Qué desayunas normalmente?"
+      ],
+      [
+        "Whaddaya plan to do this weekend?",
+        "¿Qué planeas hacer este fin de semana?"
+      ],
+      [
+        "Whaddaya mean the server's down?",
+        "¿Cómo que el servidor está caído?"
+      ],
+      [
+        "Whaddaya suggest we do about the budget?",
+        "¿Qué sugieres que hagamos sobre el presupuesto?"
+      ],
+      [
+        "Whaddaya call a junior architect in English?",
+        "¿Cómo se dice 'arquitecto junior' en inglés?"
+      ],
+      [
+        "Whaddaya think, should we use Docker here?",
+        "¿Qué piensas, deberíamos usar Docker aquí?"
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "ya",
+    "full": "you",
+    "sound": "yuh",
+    "ex": [
+      [
+        "Where're ya from?",
+        "Where are you from?"
+      ],
+      [
+        "See ya tomorrow!",
+        "See you tomorrow!"
+      ],
+      [
+        "Thank ya for your help.",
+        "Thank you for your help."
+      ],
+      [
+        "How are ya doing today?",
+        "How are you doing today?"
+      ],
+      [
+        "Call ya later, gotta run.",
+        "Te llamo luego, me tengo que ir."
+      ],
+      [
+        "I'll email ya the details.",
+        "Te voy a mandar los detalles por correo."
+      ],
+      [
+        "Nice talking to ya.",
+        "Un gusto hablar contigo."
+      ],
+      [
+        "I'll send ya the invite.",
+        "Te voy a mandar la invitación."
+      ],
+      [
+        "What's up with ya today?",
+        "¿Qué te pasa hoy?"
+      ],
+      [
+        "I owe ya one.",
+        "Te debo una."
+      ],
+      [
+        "Catch ya at the standup.",
+        "Nos vemos en el standup."
+      ],
+      [
+        "I'll text ya when I'm done.",
+        "Te escribo cuando termine."
+      ],
+      [
+        "Good to see ya again.",
+        "Qué bueno verte de nuevo."
+      ],
+      [
+        "I'll let ya know tomorrow.",
+        "Te aviso mañana."
+      ],
+      [
+        "Thanks for helping, ya know?",
+        "Gracias por ayudar, ¿sabes?"
+      ],
+      [
+        "I appreciate ya taking the time.",
+        "Aprecio que te tomes el tiempo."
+      ],
+      [
+        "I'll catch up with ya after lunch.",
+        "Te busco después del almuerzo."
+      ],
+      [
+        "Did I lose ya?",
+        "¿Te perdí?"
+      ],
+      [
+        "I hear ya, that makes sense.",
+        "Te entiendo, tiene sentido."
+      ],
+      [
+        "Talk to ya soon.",
+        "Hablamos pronto."
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "where're",
+    "full": "where are",
+    "sound": "WAIR-er",
+    "ex": [
+      [
+        "Where're ya gonna go today?",
+        "Where are you going to go today?"
+      ],
+      [
+        "Where're the files?",
+        "Where are the files?"
+      ],
+      [
+        "Where're the meeting notes?",
+        "Where are the meeting notes?"
+      ],
+      [
+        "Where're you working now?",
+        "Where are you working now?"
+      ],
+      [
+        "Where're the deployment scripts?",
+        "¿Dónde están los scripts de despliegue?"
+      ],
+      [
+        "Where're you headed after this?",
+        "¿Para dónde vas después de esto?"
+      ],
+      [
+        "Where're the test results stored?",
+        "¿Dónde se guardan los resultados de las pruebas?"
+      ],
+      [
+        "Where're the other developers on this?",
+        "¿Dónde están los otros desarrolladores en esto?"
+      ],
+      [
+        "Where're we on the migration?",
+        "¿Cómo vamos con la migración?"
+      ],
+      [
+        "Where're you staying for the conference?",
+        "¿Dónde te vas a hospedar para la conferencia?"
+      ],
+      [
+        "Where're the environment variables set?",
+        "¿Dónde se configuran las variables de entorno?"
+      ],
+      [
+        "Where're your notes from the meeting?",
+        "¿Dónde están tus notas de la reunión?"
+      ],
+      [
+        "Where're the API credentials kept?",
+        "¿Dónde se guardan las credenciales de la API?"
+      ],
+      [
+        "Where're you from originally?",
+        "¿De dónde eres originalmente?"
+      ],
+      [
+        "Where're the backups located?",
+        "¿Dónde están ubicados los respaldos?"
+      ],
+      [
+        "Where're the other servers hosted?",
+        "¿Dónde están alojados los otros servidores?"
+      ],
+      [
+        "Where're you working from this week?",
+        "¿Desde dónde estás trabajando esta semana?"
+      ],
+      [
+        "Where're the logs for that service?",
+        "¿Dónde están los logs de ese servicio?"
+      ],
+      [
+        "Where're the requirements documented?",
+        "¿Dónde están documentados los requisitos?"
+      ],
+      [
+        "Where're we meeting for lunch?",
+        "¿Dónde nos vamos a encontrar para almorzar?"
+      ]
+    ],
+    "src": 2
+  },
+  {
+    "c": "busy",
+    "full": "busy (word)",
+    "sound": "BIZ-ee",
+    "ex": [
+      [
+        "I'm busy on Sundays.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "Are you busy right now?",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "It was a busy week at work.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "The team is busy with the release.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "I'm busy with the migration this week.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "He's always busy before a release.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "Is the line busy right now?",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "We had a busy quarter with new clients.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "She's too busy to join the call.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "It's a busy time for the whole team.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "I'll be busy until Friday.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "The server was busy handling requests.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "My schedule is busy next week.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "We're busy preparing for the demo.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "He looked busy, so I didn't interrupt.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "It's been a busy sprint.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "I'm busy on calls all morning.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "The office is busy on Mondays.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "She stayed busy during the outage.",
+        "Rhymes with \"dizzy\""
+      ],
+      [
+        "We get busy around the end of the quarter.",
+        "Rhymes with \"dizzy\""
+      ]
+    ],
+    "src": 2
+  }
 ]

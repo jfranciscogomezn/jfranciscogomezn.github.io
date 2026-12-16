@@ -302,6 +302,7 @@ function pronHome(){
 function pronShow(i){const c=PRON[i];document.querySelectorAll('.chip').forEach((b,j)=>b.classList.toggle('on',j===i));
   $('#pbox').innerHTML=`<div style="margin-top:14px"><div class="row"><div class="expr">${esc(c.c)}</div>${sp(c.c)}</div>
   <p class="muted">Forma completa: <b>${esc(c.full||'')}</b>${c.sound?' · suena como <b>'+esc(c.sound)+'</b>':''}</p><p class="muted"><small>Escucha cada ejemplo y repítelo: primero lento, luego a velocidad natural.</small></p>
+  <button class="full" style="margin:8px 0" onclick="startEarWord(${i})">🎯 Practicar solo "${esc(c.c)}" (oído)</button>
   ${c.ex.slice(0,4).map((e,j)=>`<div style="margin-top:10px;display:flex;gap:8px;align-items:flex-start">${sp(e[0])}<div><b>${j+1}.</b> “${esc(e[0])}”${e[1]?`<br><span class="muted"><i>${esc(e[1])}</i></span>`:''}<div><button class="sec" style="padding:2px 8px;margin-top:4px;font-size:12px" onclick="speak(${js(e[0])},.6)">🐢 lento</button></div></div></div>`).join('')}</div>`}
 /* pool de audios: cada ejemplo con su contracción */
 const earPool=()=>PRON.flatMap(c=>c.ex.map(e=>({c:c.c,s:e[0],es:e[1]||''})));
@@ -310,10 +311,22 @@ function makeEarQs(n){const pool=shuffle(earPool());const out=[];const used=new 
     const others=shuffle(pool.filter(o=>o.c!==x.c&&!used.has(o.s))).slice(0,4);
     out.push({...x,opts:shuffle([x,...others])})}
   return out}
+/* práctica de una sola palabra: el target siempre es esa contracción;
+   distractores mezclan otras frases de la MISMA palabra (oído fino) y de otras (contraste) */
+function makeEarQsWord(i,n){const c=PRON[i];
+  const own=shuffle(c.ex.map(e=>({c:c.c,s:e[0],es:e[1]||''})));
+  const otherPool=shuffle(PRON.flatMap((cc,j)=>j===i?[]:cc.ex.map(e=>({c:cc.c,s:e[0],es:e[1]||''}))));
+  const out=[];const used=new Set();
+  for(const x of own){if(out.length>=n)break;if(used.has(x.s))continue;used.add(x.s);
+    const sameWord=shuffle(own.filter(o=>o.s!==x.s&&!used.has(o.s))).slice(0,2);
+    const others=shuffle(otherPool.filter(o=>!used.has(o.s))).slice(0,2);
+    out.push({...x,opts:shuffle([x,...sameWord,...others])})}
+  return out}
 let E=null;
-function startEar(){E={qs:makeEarQs(5),i:0,score:0,exam:false};earStep()}
+function startEar(){E={qs:makeEarQs(5),i:0,score:0,exam:false,word:null};earStep()}
+function startEarWord(i){const c=PRON[i];E={qs:makeEarQsWord(i,Math.min(5,c.ex.length)),i:0,score:0,exam:false,word:c.c};earStep()}
 function earStep(){const q=E.qs[E.i];
-  app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">${E.exam?'Examen':'Oído'} · ${E.i+1}/${E.qs.length}</span>${E.exam?'<span id="tm" class="timer"></span>':`<span class="pill">Aciertos: ${E.score}</span>`}</div>
+  app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">${E.exam?'Examen':(E.word?'🎯 '+esc(E.word):'Oído')} · ${E.i+1}/${E.qs.length}</span>${E.exam?'<span id="tm" class="timer"></span>':`<span class="pill">Aciertos: ${E.score}</span>`}</div>
   <div class="card"><p class="muted">Escucha y elige la expresión que oíste.</p>
   <div class="row" style="margin-top:10px"><button onclick="speak(${js(q.s)})">🔊 Escuchar</button>${E.exam?'':`<button class="sec" onclick="speak(${js(q.s)},.6)">🐢 Lento</button>`}</div>
   ${q.opts.map((o,j)=>`<button class="opt" onclick="earPick(${j})">${esc(o.s)}</button>`).join('')}<div id="fb"></div></div>`;
@@ -326,7 +339,10 @@ function earPick(j){const q=E.qs[E.i],o=q.opts[j],ok=o.s===q.s;
   <button class="full" onclick="earNext()">${E.i<E.qs.length-1?'Siguiente':'Ver resultado'}</button>`}
 async function earNext(){E.i++;if(E.i<E.qs.length&&!(E.exam&&E.timeUp)){earStep();return}
   if(E.exam){await finishPronExam();return}
-  app().innerHTML=`<div class="card"><h2>Resultado</h2><p>Acertaste <b>${E.score}/${E.qs.length}</b> a la primera.</p><button class="full" onclick="startEar()">Otra ronda</button><button class="full sec" onclick="pronHome()">Volver</button></div>`}
+  const wIdx=E.word?PRON.findIndex(c=>c.c===E.word):-1;
+  app().innerHTML=`<div class="card"><h2>Resultado</h2><p>Acertaste <b>${E.score}/${E.qs.length}</b> a la primera.</p>
+  <button class="full" onclick="${wIdx>=0?'startEarWord('+wIdx+')':'startEar()'}">Otra ronda${E.word?' de "'+esc(E.word)+'"':''}</button>
+  <button class="full sec" onclick="pronHome()">Volver</button></div>`}
 
 /* ---------- Examen de Pronunciation (domingo, exigente) ---------- */
 function startPronExam(){if(!PRON.length){alert('Faltan las contracciones (pronunciation.json).');return}
