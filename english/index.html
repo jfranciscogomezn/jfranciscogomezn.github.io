@@ -318,13 +318,13 @@ function makeEarQsWord(i,n){const c=PRON[i];
   const otherPool=shuffle(PRON.flatMap((cc,j)=>j===i?[]:cc.ex.map(e=>({c:cc.c,s:e[0],es:e[1]||''}))));
   const out=[];const used=new Set();
   for(const x of own){if(out.length>=n)break;if(used.has(x.s))continue;used.add(x.s);
-    const sameWord=shuffle(own.filter(o=>o.s!==x.s&&!used.has(o.s))).slice(0,2);
-    const others=shuffle(otherPool.filter(o=>!used.has(o.s))).slice(0,2);
+    const sameWord=shuffle(own.filter(o=>o.s!==x.s)).slice(0,2);
+    const others=shuffle(otherPool).slice(0,2);
     out.push({...x,opts:shuffle([x,...sameWord,...others])})}
   return out}
 let E=null;
 function startEar(){E={qs:makeEarQs(5),i:0,score:0,exam:false,word:null};earStep()}
-function startEarWord(i){const c=PRON[i];E={qs:makeEarQsWord(i,Math.min(5,c.ex.length)),i:0,score:0,exam:false,word:c.c};earStep()}
+function startEarWord(i){const c=PRON[i];E={qs:makeEarQsWord(i,c.ex.length),i:0,score:0,exam:false,word:c.c};earStep()}
 function earStep(){const q=E.qs[E.i];
   app().innerHTML=`<div class="row" style="justify-content:space-between"><span class="pill">${E.exam?'Examen':(E.word?'🎯 '+esc(E.word):'Oído')} · ${E.i+1}/${E.qs.length}</span>${E.exam?'<span id="tm" class="timer"></span>':`<span class="pill">Aciertos: ${E.score}</span>`}</div>
   <div class="card"><p class="muted">Escucha y elige la expresión que oíste.</p>
